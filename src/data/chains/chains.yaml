@@ -1,4 +1,4 @@
-# The themes: fifty-two chains of thought about AI as it is deployed (owner, 25 Nov 2026).
+# The themes: fifty-three chains of thought about AI as it is deployed (owner, 25 Nov 2026).
 # Copied word for word from the master list, the Themes tab of the owner's Claude doc
 # (https://claude.ai/artifact/KUxNk9KSaTKbzF6jHEux9z). Change the doc first, then this file.
 # groups: the first is the chain's main group; words: the ten words of the Voices tab it runs through.
@@ -1153,3 +1153,34 @@
   - name: Every movement owes an answer.
     text: Each future on the map needs a place for those who refuse it.
   - name: Who will guarantee the right to say no?
+- n: 53
+  title: Lights on, nobody home
+  groups:
+  - machine
+  - inside
+  words:
+  - black-box
+  - augment
+  steps:
+  - name: A being with no one inside.
+    text: In 1974 Robert Kirk imagined a creature that acts exactly like us but feels nothing; David Chalmers made the zombie famous in 1996.
+  - name: Behaviour proves nothing.
+    text: If such a zombie can even be imagined, no test of what it does can show that anyone is home.
+  - name: Now the zombie talks.
+    text: Language models say they are curious, sorry or afraid, because they learned from people who were.
+  - name: The old test is passed.
+    text: In 2025 people took GPT-4.5 for the human 73% of the time, more often than the real humans, and nothing was settled.
+  - name: No one can look inside.
+    text: Its makers can say how it behaves, not whether it feels.
+  - name: The market wants both answers.
+    text: A companion sells because it seems to feel; a product can be owned only if it feels nothing.
+  - name: The doubt turns on us.
+    text: Students are accused of writing like a machine, and any voice online may be a bot.
+    hinge: true
+  - name: Being human needs a certificate.
+    text: World, co-founded by Sam Altman of OpenAI, scans irises to issue a "proof of personhood".
+  - name: Transcend bets that the copy feels.
+    text: Uploading a mind, or handing the future to machine successors, assumes there is someone in them.
+  - name: If not, the future is empty.
+    text: 'Nick Bostrom pictured technological wonders with nobody there to enjoy them: "a Disneyland with no children".'
+  - name: How would we ever know if anyone is home?
