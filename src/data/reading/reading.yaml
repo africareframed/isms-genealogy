@@ -1,0 +1,119 @@
+# The reading list (owner, 4 Dec 2026): books to read alongside the map. Three that cover the whole field, then the
+# six families, each with books by its own movements' people where possible, then the history and who gains.
+# Each book: authors (names the People page knows become links), title, year, publisher, and a note of one or two
+# plain sentences on what it gives a reader of this site. Neutral: say what the book argues, never whether it is right.
+- id: start
+  name: Start here
+  text: Three books that cover the whole map.
+  books:
+    - authors: Meghan O'Gieblyn
+      title: God, Human, Animal, Machine
+      year: 2021
+      publisher: Doubleday
+      note: A former student of theology traces how Christian hopes of resurrection and an immortal soul return in transhumanism and the singularity. The genealogy this site follows, told as an essay.
+    - authors: Adam Becker
+      title: More Everything Forever
+      year: 2025
+      publisher: Basic Books
+      note: A science journalist's survey of the beliefs behind Silicon Valley's futures, from transhumanism and the singularity to effective altruism, longtermism and rationalism. It is critical of them; read it beside the movements' own books.
+    - authors: Fred Turner
+      title: From Counterculture to Cyberculture
+      year: 2006
+      publisher: University of Chicago Press
+      note: How the 1960s counterculture, through Stewart Brand and his Whole Earth network, became the digital utopianism of Silicon Valley.
+- id: transcend
+  books:
+    - authors: Ray Kurzweil
+      title: The Singularity Is Nearer
+      year: 2024
+      publisher: Viking
+      note: The movement's best-known voice updates his forecasts of 2005, holding to human-level AI by 2029 and a merger with machines by 2045.
+    - authors: Nick Bostrom
+      title: Superintelligence
+      year: 2014
+      publisher: Oxford University Press
+      note: A transhumanist philosopher asks how a machine smarter than us might arise and slip out of control. The book that turned the singularity into a safety problem.
+- id: accelerate
+  books:
+    - authors: Ezra Klein and Derek Thompson
+      title: Abundance
+      year: 2025
+      publisher: Avid Reader Press
+      note: Two journalists argue that shortages of housing, energy and science come from rules that stop building. The founding book of the abundance agenda, a strand of Techno-optimism.
+    - authors: Alex Karp and Nicholas W. Zamiska
+      title: The Technological Republic
+      year: 2025
+      publisher: Crown
+      note: Palantir's chief executive argues that the tech industry should build for the nation and its defence. The founding book of the technological republic, a strand of American Dynamism.
+- id: prevent
+  books:
+    - authors: Stuart Russell
+      title: Human Compatible
+      year: 2019
+      publisher: Viking
+      note: A co-author of the standard AI textbook explains the problem of control, and proposes machines that stay unsure of what we want. A calm way into AI safety.
+    - authors: Eliezer Yudkowsky and Nate Soares
+      title: If Anyone Builds It, Everyone Dies
+      year: 2025
+      publisher: Little, Brown
+      note: The case for an international halt, made at full length. If anyone builds superintelligence with today's methods, the authors argue, everyone dies.
+- id: protect
+  books:
+    - authors: Joy Buolamwini
+      title: Unmasking AI
+      year: 2023
+      publisher: Random House
+      note: The researcher who found that face recognition failed most often on darker-skinned women tells how that finding became the Algorithmic Justice League.
+    - authors: Mary L. Gray and Siddharth Suri
+      title: Ghost Work
+      year: 2019
+      publisher: Houghton Mifflin Harcourt
+      note: An anthropologist and a computer scientist follow the hidden workers who label data and check what AI systems produce.
+- id: reclaim
+  books:
+    - authors: Brian Merchant
+      title: Blood in the Machine
+      year: 2023
+      publisher: Little, Brown
+      note: The Luddites retold as workers who fought how machines were used against them, not machines as such. A founding book of today's neo-Luddism.
+    - authors: Tim Wu
+      title: The Master Switch
+      year: 2010
+      publisher: Knopf
+      note: Each information industry, from the telephone to the internet, began open and closed into a monopoly. The anti-monopoly tradition that digital sovereignty draws on.
+- id: doubt
+  books:
+    - authors: Arvind Narayanan and Sayash Kapoor
+      title: AI Snake Oil
+      year: 2024
+      publisher: Princeton University Press
+      note: Two computer scientists sort AI that works from AI that cannot, above all the software that claims to predict people's futures. The book behind Normal technology.
+    - authors: Emily M. Bender and Alex Hanna
+      title: The AI Con
+      year: 2025
+      publisher: Harper
+      note: A linguist and a sociologist argue that "AI" is a marketing term, and that the hype serves the companies selling it.
+- id: history
+  name: The history and who gains
+  text: Where the movements come from, and who has gained from technology before.
+  books:
+    - authors: Joseph Weizenbaum
+      title: Computer Power and Human Reason
+      year: 1976
+      publisher: W. H. Freeman
+      note: The MIT scientist who built the ELIZA chatbot warns against handing human judgement to computers. The first critique from inside the field.
+    - authors: Daron Acemoglu and Simon Johnson
+      title: Power and Progress
+      year: 2023
+      publisher: PublicAffairs
+      note: Two economists survey a thousand years of technology and ask who gained from it. Progress spread, they find, when others had the power to make it.
+    - authors: Karen Hao
+      title: Empire of AI
+      year: 2025
+      publisher: Penguin Press
+      note: A reporter's account of OpenAI, from its founding mission to the race, and of the workers and places that supply it.
+    - authors: Parmy Olson
+      title: Supremacy
+      year: 2024
+      publisher: St. Martin's Press
+      note: How Demis Hassabis at DeepMind and Sam Altman at OpenAI went from idealistic missions to a race backed by Google and Microsoft.
