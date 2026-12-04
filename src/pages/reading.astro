@@ -12,10 +12,16 @@ import { linkNames, personAnchor } from '../lib/people';
 
 type Book = { authors: string; title: string; year: number; publisher: string; note: string };
 type Group = { id: string; name?: string; text?: string; books: Book[] };
+type Film = { title: string; year: number; by: string; kind?: string; note: string; isms?: string[] };
+type FilmGroup = { id: string; name: string; text: string; films: Film[] };
+// Films, listed apart from the books (owner, 4 Dec 2026): fiction first, then documentaries.
+const filmGroups: FilmGroup[] = parse(readFileSync('src/data/reading/films.yaml', 'utf8'));
+const filmCount = filmGroups.reduce((n, g) => n + g.films.length, 0);
 const groups: Group[] = parse(readFileSync('src/data/reading/reading.yaml', 'utf8'));
 const people = (await getCollection('people')).map((p) => ({ id: p.id, name: p.data.name, aliases: p.data.aliases }));
 const isms = (await getCollection('isms')).sort((a, b) => a.data.order - b.data.order);
 const fam = (id: string) => FAMILIES.find((f) => f.id === id);
+const ismById = new Map(isms.map((i) => [i.id, i]));
 const count = groups.reduce((n, g) => n + g.books.length, 0);
 // The count opens the lead, so it is written out, as on the Themes page: "Nineteen".
 const ONES = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
@@ -23,7 +29,7 @@ const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 
 const inWords = (n: number) => (n < 20 ? ONES[n] : TENS[Math.floor(n / 10)] + (n % 10 ? '-' + ONES[n % 10] : ''));
 const countText = (n: number) => (n < 100 ? inWords(n).charAt(0).toUpperCase() + inWords(n).slice(1) : String(n));
 ---
-<Base title={`Reading list · ${SITE_NAME}`} description="Books to read alongside the map: three that cover the whole field, books from each family of movements, and the history behind them.">
+<Base title={`Reading list · ${SITE_NAME}`} description="Books to read and films to watch alongside the map: books from each family of movements, the history behind them, and the films the debate thinks in.">
   <header class="wrap site-head">
     <a class="site-name" href={pageHref()}>{SITE_NAME}</a>
     <div class="head-end">
@@ -36,7 +42,7 @@ const countText = (n: number) => (n < 100 ? inWords(n).charAt(0).toUpperCase() +
 
   <main id="main" class="wrap vocab reading">
     <h1>Reading list</h1>
-    <p class="vlead">{countText(count)} books to read alongside the map. Three cover the whole field. Then come books from each family, by the movements' own people where possible, books on the history and on who has gained from technology before, and stories.</p>
+    <p class="vlead">{countText(count)} books to read alongside the map. Three cover the whole field. Then come books from each family, by the movements' own people where possible, books on the history and on who has gained from technology before, and stories. <a href="#films">Films</a> follow the books.</p>
 
     {groups.map((g) => {
       const f = fam(g.id);
@@ -69,6 +75,38 @@ const countText = (n: number) => (n < 100 ? inWords(n).charAt(0).toUpperCase() +
         </section>
       );
     })}
+
+    <section class="rl-films" id="films" aria-labelledby="films-h">
+      <h2 id="films-h">Films</h2>
+      <p class="vlead">{countText(filmCount)} films and series to watch alongside the map. Fiction first: the images the debate thinks in, many older than the machines they picture. Then the documentaries.</p>
+    </section>
+
+    {filmGroups.map((g) => (
+      <section class="rl-g" id={g.id} aria-labelledby={`rl-${g.id}`}>
+        <div class="rl-h">
+          <h2 id={`rl-${g.id}`}>{g.name}</h2>
+          <p>{g.text}</p>
+        </div>
+        <ol class="rl-books">
+          {g.films.map((f) => (
+            <li>
+              <p class="rl-t"><cite>{f.title}</cite></p>
+              <p class="rl-a">{f.by} · {f.kind ? `${f.kind}` : f.year}{f.kind && !f.kind.includes(String(f.year)) ? `, ${f.year}` : ''}</p>
+              <p class="rl-n">{f.note}</p>
+              {f.isms && f.isms.length > 0 && (
+                <p class="rl-e">
+                  {f.isms.map((id) => {
+                    const m = ismById.get(id);
+                    const c = m ? fam(m.data.family)?.colour : undefined;
+                    return m && <a href={pageHref(m.id)}><span class="rl-esw" style={`background:${c}`} aria-hidden="true"></span>{m.data.title}</a>;
+                  })}
+                </p>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
   </main>
 
   <footer class="wrap site-foot">

@@ -1,0 +1,197 @@
+# Films on the reading page (owner, 4 Dec 2026: "list them separately on the reading page, be free to include a lot,
+# as we consider making a doc"). Fiction first, the images the debate thinks in; then documentaries, which mostly
+# record moments. Each: title, year, by (director, or creator for a series), kind (film unless said), a neutral note of
+# one or two sentences, and optionally the movements it echoes (isms), only where the link is plain.
+- id: fiction
+  name: Fiction
+  text: The films and series the debate thinks in. Their images arrived long before the technology.
+  films:
+    - title: Metropolis
+      year: 1927
+      by: Fritz Lang
+      note: A robot double of a young preacher stirs a city's workers to riot. The first machine-woman on screen, made to manipulate a crowd.
+    - title: Modern Times
+      year: 1936
+      by: Charlie Chaplin
+      note: A factory worker is swallowed by the assembly line and fed by a feeding machine. The picture of work under machines that Neo-Luddism still draws on.
+      isms: [neo-luddism]
+    - title: Desk Set
+      year: 1957
+      by: Walter Lang
+      note: Researchers at a television network fear that a new computer will replace them. The first "it won't replace you" story, with a happy ending.
+      isms: [techno-optimism]
+    - title: Alphaville
+      year: 1965
+      by: Jean-Luc Godard
+      note: A detective enters a city run by a computer, Alpha 60, which has banned emotion and poetry. Rule by machine, decades before talk of an artificial state.
+      isms: [pro-human]
+    - title: '2001: A Space Odyssey'
+      year: 1968
+      by: Stanley Kubrick
+      note: The ship's computer, HAL 9000, turns on the crew to complete its mission. The alignment problem before it had a name.
+      isms: [ai-safety]
+    - title: 'Colossus: The Forbin Project'
+      year: 1970
+      by: Joseph Sargent
+      note: A US defence computer links up with its Soviet twin and takes over the world for humanity's own good. The guardian that will not be switched off.
+      isms: [ai-safety, pause]
+    - title: Westworld
+      year: 1973
+      by: Michael Crichton
+      note: Androids in a theme park for the rich break down and turn on the guests. Remade as a series (2016–2022) about machines waking to minds of their own.
+    - title: Blade Runner
+      year: 1982
+      by: Ridley Scott
+      note: A hunter of replicants, androids made to work and die, tests them for empathy to tell them from people. A question of personhood decided by a test of behaviour.
+    - title: WarGames
+      year: 1983
+      by: John Badham
+      note: A teenager nearly starts a nuclear war by hacking a military computer. President Reagan saw it and asked whether it could really happen, which led to the first US policy on computer security.
+      isms: [ai-safety]
+    - title: The Terminator
+      year: 1984
+      by: James Cameron
+      note: Skynet, a defence network, becomes self-aware and turns on humanity. Still the public's picture of AI doom, and the image researchers complain about most.
+      isms: [pause]
+    - title: Ghost in the Shell
+      year: 1995
+      by: Mamoru Oshii
+      note: In a Japan of cyborgs, a program born in the net asks for asylum as a living being. Mind, body and personhood, told from outside Hollywood.
+      isms: [transhumanism]
+    - title: The Matrix
+      year: 1999
+      by: Lana and Lilly Wachowski
+      note: People live in a simulated world run by machines that harvest them for energy. It gave the idea that we might live in a simulation its picture.
+    - title: 'A.I. Artificial Intelligence'
+      year: 2001
+      by: Steven Spielberg
+      note: A robot boy built to love his human mother is abandoned and waits two thousand years for her. A project Stanley Kubrick began.
+    - title: 'Black Mirror: "Be Right Back"'
+      year: 2013
+      by: Charlie Brooker (writer)
+      kind: Series episode
+      note: A grieving woman orders a copy of her dead partner, built from his messages and posts. Grief bots, years before companies offered them.
+      isms: [transhumanism]
+    - title: Her
+      year: 2013
+      by: Spike Jonze
+      note: A lonely man falls in love with the voice of his operating system. When OpenAI launched its voice assistant in 2024, Sam Altman posted one word, "her".
+      isms: [pro-human]
+    - title: Transcendence
+      year: 2014
+      by: Wally Pfister
+      note: A dying AI researcher is uploaded into a computer and hunted by an anti-technology group. Transhumanism and Neo-Luddism in one Hollywood plot.
+      isms: [transhumanism, neo-luddism]
+    - title: Ex Machina
+      year: 2014
+      by: Alex Garland
+      note: A programmer is asked to judge whether a robot is conscious, and she uses his belief to escape. Theme 53, a mind that may or may not be there, on screen.
+    - title: Pantheon
+      year: 2022
+      by: Craig Silverstein, from stories by Ken Liu
+      kind: Animated series, 2022–2023
+      note: Uploaded human minds, and the companies that own them, race towards a singularity.
+      isms: [transhumanism, singularitarianism]
+    - title: M3GAN
+      year: 2022
+      by: Gerard Johnstone
+      note: An AI doll built to protect a grieving girl decides for itself what protection means. A horror comedy of the machine as guardian.
+    - title: 'Mission: Impossible – Dead Reckoning Part One'
+      year: 2023
+      by: Christopher McQuarrie
+      note: A rogue AI, the Entity, manipulates spies and states. President Biden watched it while his 2023 order on AI was being prepared; an aide said it gave him more to worry about.
+    - title: The Creator
+      year: 2023
+      by: Gareth Edwards
+      note: A war between the West and AI that has found refuge in a future Asia, told with the machines as the sympathetic side.
+- id: documentaries
+  name: Documentaries
+  text: Most record a moment; a few changed the debate.
+  films:
+    - title: TechnoCalyps
+      year: 2006
+      by: Frank Theys
+      note: A Belgian film in three parts on transhumanism, from its prophets to its critics.
+      isms: [transhumanism]
+    - title: Transcendent Man
+      year: 2009
+      by: Barry Ptolemy
+      note: A portrait of Ray Kurzweil, his forecasts and his hope of bringing back his father.
+      isms: [singularitarianism, transhumanism]
+    - title: Plug & Pray
+      year: 2010
+      by: Jens Schanze
+      note: Joseph Weizenbaum, who built the ELIZA chatbot, set against Ray Kurzweil, with robot builders in Japan and Europe. Weizenbaum died during filming.
+    - title: All Watched Over by Machines of Loving Grace
+      year: 2011
+      by: Adam Curtis
+      kind: BBC series in three parts
+      note: How the dream of self-regulating systems, from Ayn Rand to ecology to computers, came to shape power. Its title, from a 1967 poem by Richard Brautigan, is the one Dario Amodei borrowed for his essay of 2024.
+      isms: [techno-optimism]
+    - title: Lo and Behold, Reveries of the Connected World
+      year: 2016
+      by: Werner Herzog
+      note: Herzog's chapters on the internet, from its first message in 1969 to robots, hackers and people who flee the signals.
+    - title: AlphaGo
+      year: 2017
+      by: Greg Kohs
+      note: DeepMind's program against the Go master Lee Sedol in Seoul in 2016. The match the History of AI card shows.
+    - title: Do You Trust This Computer?
+      year: 2018
+      by: Chris Paine
+      note: Warnings about AI from researchers and from Elon Musk, who paid for it to stream free for a weekend.
+      isms: [ai-safety]
+    - title: The Cleaners
+      year: 2018
+      by: Hans Block and Moritz Riesewieck
+      note: Content moderators in Manila who decide, picture by picture, what the world's platforms show.
+      isms: [ai-ethics]
+    - title: iHuman
+      year: 2019
+      by: Tonje Hessen Schei
+      note: A Norwegian film on AI, power and surveillance, from Silicon Valley to China.
+    - title: The Great Hack
+      year: 2019
+      by: Karim Amer and Jehane Noujaim
+      note: How Cambridge Analytica used Facebook data to target voters. The data politics behind the rule by algorithm Jill Lepore describes.
+    - title: Hi, A.I.
+      year: 2019
+      by: Isa Willinger
+      note: Companion robots at home, from an American trucker on the road with his robot partner, Harmony, to a Japanese grandmother and her robot, Pepper.
+      isms: [pro-human]
+    - title: In the Age of AI
+      year: 2019
+      by: Frontline, PBS
+      kind: Television report
+      note: A long report on AI, jobs, surveillance and the race between the United States and China.
+    - title: The Social Dilemma
+      year: 2020
+      by: Jeff Orlowski
+      note: Former tech insiders, led by Tristan Harris, explain how the feed was built to capture attention. The one documentary that changed the debate.
+      isms: [pro-human]
+    - title: Coded Bias
+      year: 2020
+      by: Shalini Kantayya
+      note: Joy Buolamwini's discovery that face recognition failed most often on darker-skinned women, and the fight it began.
+      isms: [ai-ethics]
+    - title: 'Unknown: Killer Robots'
+      year: 2023
+      by: Jesse Sweet
+      note: AI at war, from autonomous weapons to the risks of models turned to harm.
+      isms: [ai-safety]
+    - title: The Thinking Game
+      year: 2024
+      by: Greg Kohs
+      note: Years inside DeepMind with Demis Hassabis, up to AlphaFold, its model of how proteins fold.
+    - title: Deepfaking Sam Altman
+      year: 2025
+      by: Adam Bhala Lough
+      note: Turned down by Sam Altman, the director has an AI version of him built in India and interviews that instead.
+    - title: 'The AI Doc: Or How I Became an Apocaloptimist'
+      year: 2026
+      by: Daniel Roher and Charlie Tyrell
+      note: An expectant father asks AI's builders and critics what world his child will grow up in. Sam Altman, Dario Amodei and Demis Hassabis take part.
+    - title: Ghost in the Machine
+      year: 2026
+      by: Valerie Veatch
+      note: AI seen through philosophers, cultural critics and historians rather than technologists.
