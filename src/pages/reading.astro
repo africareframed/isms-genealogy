@@ -36,7 +36,7 @@ const countText = (n: number) => (n < 100 ? inWords(n).charAt(0).toUpperCase() +
 
   <main id="main" class="wrap vocab reading">
     <h1>Reading list</h1>
-    <p class="vlead">{countText(count)} books to read alongside the map. Three cover the whole field. Then come books from each family, by the movements' own people where possible, and books on the history and on who has gained from technology before.</p>
+    <p class="vlead">{countText(count)} books to read alongside the map. Three cover the whole field. Then come books from each family, by the movements' own people where possible, books on the history and on who has gained from technology before, and stories.</p>
 
     {groups.map((g) => {
       const f = fam(g.id);

@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-04: Reading list grows to thirty-two (owner, 23:17, from his own library): Homo Deus, Zero to One, Enlightenment Now, The Coming Wave, Life 3.0, The Anxious Generation, The Chaos Machine, Technofeudalism, Lepore's The Rise and Fall of the Artificial State, Nexus, Capital in the Twenty-First Century, and a new Stories group (Blindsight, Mythos).
 - 2026-12-04: Reading list (owner, 22:38): a new page and menu item after Themes, nineteen books in eight groups (start here, the six families, the history and who gains), authors linked to the People page.
 - 2026-12-04: "In plain words" under all 53 themes (owner, 19:41–19:45: keep the steps, add an explanation an outsider can follow; the sample for chain 1 approved as "absolutely perfect"): two to four paragraphs each, the chain's own step names in italics, the hinge named, historical references where they help. In the Themes doc under each chain first, then `explain` in chains.yaml. Draft; the facts the writers added are checked against sources they opened.
 - 2026-12-03: Themes chain 53, "Lights on, nobody home" (owner, 22:42: p-zombies and AI), in the doc first, then the site; groups machine and inside, words black-box and augment. Draft.

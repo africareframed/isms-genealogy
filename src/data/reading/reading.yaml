@@ -1,5 +1,6 @@
 # The reading list (owner, 4 Dec 2026): books to read alongside the map. Three that cover the whole field, then the
-# six families, each with books by its own movements' people where possible, then the history and who gains.
+# six families, each with books by its own movements' people where possible, then the history and who gains, then
+# stories (owner, 4 Dec 2026: books from his own library added the same evening).
 # Each book: authors (names the People page knows become links), title, year, publisher, and a note of one or two
 # plain sentences on what it gives a reader of this site. Neutral: say what the book argues, never whether it is right.
 - id: start
@@ -33,6 +34,11 @@
       year: 2014
       publisher: Oxford University Press
       note: A transhumanist philosopher asks how a machine smarter than us might arise and slip out of control. The book that turned the singularity into a safety problem.
+    - authors: Yuval Noah Harari
+      title: Homo Deus
+      year: 2016
+      publisher: Harvill Secker
+      note: A historian imagines a century in which humans seek immortality, happiness and godlike powers, and data takes over from human judgement. An outside account of the hopes Transcend holds.
 - id: accelerate
   books:
     - authors: Ezra Klein and Derek Thompson
@@ -45,6 +51,16 @@
       year: 2025
       publisher: Crown
       note: Palantir's chief executive argues that the tech industry should build for the nation and its defence. The founding book of the technological republic, a strand of American Dynamism.
+    - authors: Peter Thiel with Blake Masters
+      title: Zero to One
+      year: 2014
+      publisher: Crown Business
+      note: 'The investor''s lectures on start-ups: progress comes from building new things, and every great company aims at a monopoly. A founding text of his techno-optimism.'
+    - authors: Steven Pinker
+      title: Enlightenment Now
+      year: 2018
+      publisher: Viking
+      note: A psychologist argues with data that reason, science and humanism have made life steadily better. Techno-optimists draw on it, and it dismisses fears of an AI apocalypse.
 - id: prevent
   books:
     - authors: Stuart Russell
@@ -57,6 +73,16 @@
       year: 2025
       publisher: Little, Brown
       note: The case for an international halt, made at full length. If anyone builds superintelligence with today's methods, the authors argue, everyone dies.
+    - authors: Mustafa Suleyman with Michael Bhaskar
+      title: The Coming Wave
+      year: 2023
+      publisher: Crown
+      note: A co-founder of DeepMind, now head of Microsoft AI, argues that AI and synthetic biology will spread unstoppably unless states learn to contain them.
+    - authors: Max Tegmark
+      title: Life 3.0
+      year: 2017
+      publisher: Knopf
+      note: The physicist who co-founded the Future of Life Institute maps the futures superintelligence could bring. It opens with the fable of a small team that quietly builds one.
 - id: protect
   books:
     - authors: Joy Buolamwini
@@ -69,6 +95,16 @@
       year: 2019
       publisher: Houghton Mifflin Harcourt
       note: An anthropologist and a computer scientist follow the hidden workers who label data and check what AI systems produce.
+    - authors: Jonathan Haidt
+      title: The Anxious Generation
+      year: 2024
+      publisher: Penguin Press
+      note: A social psychologist links the rise in teenage anxiety to smartphones and social media, and calls for phone-free schools. Its campaigns are a root of Pro-human's families' campaigns; some researchers dispute the causal link.
+    - authors: Max Fisher
+      title: The Chaos Machine
+      year: 2022
+      publisher: Little, Brown
+      note: A reporter traces how social media's algorithms amplified outrage and division around the world. The critique of the feed that humane technology builds on.
 - id: reclaim
   books:
     - authors: Brian Merchant
@@ -81,6 +117,11 @@
       year: 2010
       publisher: Knopf
       note: Each information industry, from the telephone to the internet, began open and closed into a monopoly. The anti-monopoly tradition that digital sovereignty draws on.
+    - authors: Yanis Varoufakis
+      title: Technofeudalism
+      year: 2023
+      publisher: Bodley Head
+      note: A former Greek finance minister argues that cloud platforms have replaced markets with digital fiefdoms, and capitalism with something worse. A source for calls to take back control of digital infrastructure.
 - id: doubt
   books:
     - authors: Arvind Narayanan and Sayash Kapoor
@@ -117,3 +158,32 @@
       year: 2024
       publisher: St. Martin's Press
       note: How Demis Hassabis at DeepMind and Sam Altman at OpenAI went from idealistic missions to a race backed by Google and Microsoft.
+    - authors: Jill Lepore
+      title: The Rise and Fall of the Artificial State
+      year: 2026
+      publisher: Liveright
+      note: A Harvard historian traces how rule by machines made by corporations grew over a century to replace self-government, and argues it can be dismantled.
+    - authors: Yuval Noah Harari
+      title: Nexus
+      year: 2024
+      publisher: Random House
+      note: A history of information networks, from stories and bureaucracies to AI, asking what happens when the network makes decisions of its own.
+    - authors: Thomas Piketty
+      title: Capital in the Twenty-First Century
+      year: 2014
+      publisher: Belknap Press
+      note: 'An economist''s study of two centuries of wealth: when the return on capital outpaces growth, wealth concentrates. The background to who gains when machines do the work.'
+- id: stories
+  name: Stories
+  text: Fiction and myth the debate keeps returning to.
+  books:
+    - authors: Peter Watts
+      title: Blindsight
+      year: 2006
+      publisher: Tor
+      note: A science-fiction novel about first contact with beings that are highly intelligent and may not be conscious at all. The question of theme 53, intelligence with no one home, as fiction.
+    - authors: Stephen Fry
+      title: Mythos
+      year: 2017
+      publisher: Michael Joseph
+      note: The Greek myths retold, among them Prometheus, who stole fire from the gods for humans. Some of the hopes and fears around AI are as old as these stories.
