@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-04: Nexus back on the reading list (owner, 23:26), after Lepore. Thirty-three books.
 - 2026-12-04: Reading list (owner, 23:24): Nexus and Piketty's Capital out (one Harari is enough; Capital barely touches technology); Murgia's Code Dependent (Protect) and Kai-Fu Lee's AI Superpowers (history) in, for voices from beyond the US and Britain. Still thirty-two.
 - 2026-12-04: Reading list grows to thirty-two (owner, 23:17, from his own library): Homo Deus, Zero to One, Enlightenment Now, The Coming Wave, Life 3.0, The Anxious Generation, The Chaos Machine, Technofeudalism, Lepore's The Rise and Fall of the Artificial State, Nexus, Capital in the Twenty-First Century, and a new Stories group (Blindsight, Mythos).
 - 2026-12-04: Reading list (owner, 22:38): a new page and menu item after Themes, nineteen books in eight groups (start here, the six families, the history and who gains), authors linked to the People page.
