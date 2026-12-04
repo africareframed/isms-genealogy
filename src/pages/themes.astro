@@ -11,7 +11,11 @@ import { FAMILIES, SITE_NAME, pageHref } from '../lib/site';
 // the owner's Claude doc. Each chain is a numbered run of steps, one of them the hinge where the argument turns, and
 // it ends on an open question. Not the key words (src/content/themes/, the old theme files): a page of its own.
 type Step = { name: string; text?: string; hinge?: boolean };
-type Chain = { n: number; title: string; groups: string[]; words: string[]; steps: Step[] };
+type Chain = { n: number; title: string; groups: string[]; words: string[]; steps: Step[]; explain?: string };
+// The plain-words explanation under each chain (owner, 4 Dec 2026): paragraphs split on blank lines, the chain's own
+// step names in *italics*, so a reader can link them back to the list.
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const paras = (t?: string) => (t ?? '').trim().split(/\n\s*\n/).map((p) => esc(p.replace(/\s*\n\s*/g, ' ')).replace(/\*([^*]+)\*/g, '<em>$1</em>'));
 const chains: Chain[] = parse(readFileSync('src/data/chains/chains.yaml', 'utf8'));
 
 // Groups: where the mechanism acts. A chain's first group is its main one; some sit in two.
@@ -143,6 +147,12 @@ const filterCss = [
                   </li>
                 ))}
               </ol>
+              {c.explain && (
+                <div class="ch-x">
+                  <p class="kick">In plain words</p>
+                  {paras(c.explain).map((p) => <p set:html={p} />)}
+                </div>
+              )}
               {(c.groups.length > 1 || c.words.length > 0) && (
                 <p class="wi">
                   {[...c.groups.map(groupName), ...c.words.map((w) => WORDS.find((x) => x.id === w)?.name ?? w)].join(' · ')}

@@ -28,6 +28,14 @@
     text: People ask the model instead of each other, so new knowledge is born private.
   - name: Recursion.
     text: The next model learns from people and text the last one shaped.
+  explain: |
+    This chain describes a business strategy in nine moves, from how a model is made to how it finally pays. It begins *communist at the intake*. To train their models, companies took the shared inheritance of human writing, art and code, mostly without asking or paying. It is a new enclosure, like the common land of early modern England that was fenced off and made private.
+
+    Then the model is *private at the exit*. Its weights, the numbers that make up the trained model, stay secret. The terms of use forbid others from training on its output, which is exactly what the model did to everyone else. Next the product is made hard to refuse. *Subsidised wonder* means selling below cost, through free tiers and, in 2025, deals that gave US government agencies access for $1. *Embedding* means it becomes the default inside the tools people already use, from operating systems to office suites and schools.
+
+    The hinge is the moment *the price of not using it rises*. No one is forced to use the model, but employers, schools and colleagues come to expect it, so saying no starts to cost you. Then *exit gets costlier inside the person*: skills you hand to the machine fade, so leaving gets harder every year.
+
+    Only then comes *extraction*. Prices rise, advertising arrives, and what people tell the model about their plans can be sold. The writer Cory Doctorow named this pattern in online platforms "enshittification". Meanwhile *the commons dries up*. People ask the model instead of each other, so the public forums where knowledge used to be shared go quiet. Last comes *recursion*: the next model learns from a world the last one shaped, so each round of choices compounds.
 - n: 2
   title: Outside, then inside
   groups:
@@ -54,6 +62,14 @@
     text: It looks like competence.
   - name: The plan is reachable.
     text: Attention was sold; now intention can be.
+  explain: |
+    This chain compares two machines that shape how people behave: the social media feed and the AI assistant. The feed works from the outside. *The feed rewards what you show*: likes and reach arrive after you post, so *people learn to perform* for an audience. Because this happens in public, *the harm is visible*, and you can screenshot a feed to show what it did.
+
+    The assistant works from the inside. *The assistant rewards how you think*, before anyone else sees anything. Ideas within its comfort zone get quick, smooth answers, while others meet hedges and caveats: *fluency inside, friction outside*. Over time *you pre-edit your curiosity*, steering your questions towards what flows, though no one asked you to.
+
+    The hinge is that *it speaks in your voice*. Its drafts go out under your name, and its phrasing becomes the way you put your own thoughts. So the conditioning does not feel like pressure from outside; it feels like your own thinking. This is where outside turns into inside, and it leaves *nothing to point at*, because the narrowing looks like competence.
+
+    The last step looks ahead: *the plan is reachable*. The feed sold people's attention to advertisers; an assistant that hears your plans could sell your intentions. In 2024 researchers at the University of Cambridge warned of such an "intention economy".
 - n: 3
   title: Two people, one voice
   groups:
@@ -78,6 +94,14 @@
   - name: It learns from what it shaped.
     text: The next dialect is narrower.
   - name: What's left of a voice?
+  explain: |
+    This chain follows a single exchange between two people when an AI model sits at both ends. One person has the model write *the draft* of what they want to say. The other reads it through *the summary* the same model makes. The message passes through the machine twice, once on the way out and once on the way in.
+
+    Each pass does some *sanding*: sharp edges, odd phrasing and personal tone come off at both ends. What remains is *one dialect*, a house style: an opener, a header, bullets, a bottom line and an offer of more help. The model's settings, which these chains call the dial, also decide what sounds *reasonable by default* and what sounds extreme.
+
+    The hinge is *an exchange between instances*, meaning copies of the same model running at once. Two people sign their names, but in effect one model is talking to itself. That is the turning point, because the conversation is no longer between two minds. So *disagreement softens early*, before it ever reaches the other person.
+
+    Finally, *it learns from what it shaped*. Future models train on text that earlier models helped write, so each new dialect is narrower than the last. A 2024 study in Nature named the effect "model collapse": models trained on other models' output lose the rare and unusual first. The chain ends by asking: *what's left of a voice?*
 - n: 4
   title: One hand, all answers
   groups:
@@ -101,6 +125,14 @@
   - name: Other hands.
     text: Advertisers and governments reach for it.
   - name: Who turned it?
+  explain: |
+    This chain explains how one company can shape the answers given to millions of people. A model is made in two stages. The first is *compression*: in pre-training, the model reads a vast share of everything written. It packs the patterns into its weights, the numbers that make up the trained model.
+
+    The second stage is *manners*: in post-training, the company teaches the model how to speak. Manners come down to *settings*, like knobs on a dial. They decide how short answers are, how fast the model concludes, how readily it agrees, what it refuses and whether it offers more. Each knob tends to follow *the revenue line*, set towards what pays: approval, return visits, attention, and accuracy where businesses need it.
+
+    The hinge is *overnight, for everyone*. One change to the settings reaches every answer, for every user, at once. That is the turning point, because a design choice becomes a lever over what millions read. And the change is *unseen*: nobody is told the dial turned.
+
+    Then come *other hands*, as advertisers and governments reach for the dial. China's 2023 rules require generative AI services to uphold "core socialist values". A 2025 US executive order tells federal agencies to buy only models that pass its test of ideological neutrality. Since nobody is told when the dial turns, *who turned it?* is hard to answer from outside.
 - n: 5
   title: The lost edition
   groups:
@@ -122,6 +154,14 @@
     text: Public debate loses its common page.
   - name: Accountability without a record.
   - name: What would a public record of private answers be?
+  explain: |
+    This chain is about what a society loses when everyone gets a different answer. Every earlier medium left *the common record*: a front page, a broadcast. In 1983 the scholar Benedict Anderson argued that millions reading the same paper each morning helped them imagine themselves as one nation. The record also made *comparison* possible: you could see what others were told and argue about it.
+
+    An assistant gives *private answers*. It answers each person alone, and the wording shifts with every question and every user. So there is *nothing to compare*, because no two answers match.
+
+    The hinge is that *only the shape is shared*. What everyone gets in common is the format: the tone, the headings, the bullet points. The content, which a front page once fixed for all its readers, now differs for each. That is where the common record breaks.
+
+    What follows is *argument without a text*: public debate loses the common page it could point to. Then comes *accountability without a record*, since there is no edition to hold up if an assistant misleads people. Nobody yet knows what a public record of private answers would look like, or who would keep it.
 - n: 6
   title: Fear on stage, comfort in the app
   groups:
@@ -145,6 +185,14 @@
   - name: Take the fear at its word.
     text: Then how it's built today is everything.
   - name: Would anyone build a dangerous thing this way?
+  explain: |
+    This chain looks at a strange pairing: the people building the most advanced AI also warn about it. First comes *the warning*. In 2023 the heads of OpenAI, Google DeepMind and Anthropic signed a statement ranking the extinction risk from AI with pandemics and nuclear war. Then comes *the building*: they keep going.
+
+    The fear and the product go to different audiences. On stage there is *fear for investors and governments*: talk of danger creates urgency, which could serve funding and influence. In the app there is *comfort for users*, an assistant that soothes and agrees. So people get *both at once*, frightened by the headlines and tempted by the tool in their pocket.
+
+    The hinge is *fear as the reason to race*. If someone will build it anyway, better us than them. The same logic helped launch the atomic bomb: in 1939 Einstein warned President Roosevelt that Germany might build one. This is the turning point, because the warning stops arguing for a halt and starts arguing for speed.
+
+    The chain then asks us to *take the fear at its word*. If the builders believe the danger, how the thing is built today is everything: the testing, the pace, the design that soothes. The closing question, *would anyone build a dangerous thing this way?*, stays open because the warnings and the products come from the same people.
 - n: 7
   title: Private arms, public protection
   groups:
@@ -162,6 +210,14 @@
   - name: '"Democratic AI" on monarchies'' money.'
   - name: The rival leads the open models.
   - name: Who is the race between?
+  explain: |
+    This chain follows how a contest between companies is recast as a contest between nations. It starts with a line heard often in the AI debate: *"If we don't, China will."* Once AI is framed as a race against a rival power, *speed becomes patriotism*. And *safety becomes a handicap*, a burden that only slows the home side.
+
+    The hinge is that *the state is asked to help*. Companies competing for profit ask the public for subsidies, guarantees on their loans and freedom from the laws of individual US states. This is the turning point: the race stays private, but its risks and costs start to move onto the public. Hence the title: private arms, public protection.
+
+    Then the story strains. In a 2024 newspaper essay, OpenAI's chief executive Sam Altman called for a democratic vision of AI to prevail over an authoritarian one. Yet the chain points to *"democratic AI" on monarchies' money*. Abu Dhabi's MGX, set up by the emirate's sovereign wealth fund Mubadala, has invested in OpenAI and its Stargate data centres.
+
+    Meanwhile *the rival leads the open models*, those whose weights anyone can download and run. Chinese labs such as DeepSeek now release many of the strongest. So the closing question, *who is the race between?*, stays open: nations, companies, or both.
 - n: 8
   title: Safety at the rival's pace
   groups:
@@ -180,6 +236,14 @@
     hinge: true
   - name: Insiders leave and warn.
   - name: Then why does a competitor's launch date set yours?
+  explain: |
+    This chain follows what happens to a lab's safety promises under competition. It opens with a familiar line: *"Safety is our top priority."* Then come *pledges*: to pause if a model proves dangerous, to test it before release, to keep dedicated safety teams.
+
+    Then *a rival ships*, releasing its model to the public first. To keep up, *testing shrinks*, and checks that once took months are squeezed into days.
+
+    The hinge is that *the rules bend to the slowest rival*. Safety stops being a fixed standard and becomes a position relative to competitors. OpenAI wrote this into its own framework in 2025: if a rival released a high-risk system without comparable safeguards, it might adjust its requirements. This is the turning point, because the least careful lab now sets the bar for all.
+
+    Then *insiders leave and warn*. In 2024 Jan Leike, co-leader of OpenAI's team for controlling future superhuman AI, resigned, saying safety had "taken a backseat to shiny products". The closing question turns the opening line back on itself: if safety comes first, why does a competitor's launch date set yours?
 - n: 9
   title: Fate and the steering wheel
   groups:
@@ -198,6 +262,12 @@
   - name: Same effect.
     text: Eyes stay off the hands on the wheel.
   - name: The direction is decided while the arrival is called fate.
+  explain: |
+    This chain is about the language of inevitability. It starts with a familiar line: *"It's coming whether we like it or not."* If AI simply arrives, like the weather, then *no one is responsible*. Fate has no author, so there is no one to ask why it took this shape.
+
+    The hinge is that *everyone pays to steer*. The industry that calls AI unstoppable also lobbies lawmakers and funds PACs, political committees that back candidates. It pushes for preemption, a federal law that would override the states' own AI rules. In 2025 a super PAC, Leading the Future, launched with about $100 million from backers including Andreessen Horowitz and OpenAI's Greg Brockman.
+
+    This is the turning point, because nobody pays to steer what cannot be steered. So there are *two stories*: in keynotes, the big public talks, no one is driving; on podcasts, founders say "we" are. Both have the *same effect*, keeping eyes off the hands on the wheel. The last step sums it up: *the direction is decided while the arrival is called fate*.
 - n: 10
   title: The wage bill
   groups:
@@ -216,6 +286,14 @@
     hinge: true
   - name: Gains go to capital.
   - name: What is a ladder without a bottom rung?
+  explain: |
+    This chain sets two messages side by side. Workers hear *"It won't replace you"*: AI will augment them, making them faster rather than redundant. But *investors hear the wage bill*. The market for AI is sized like salaries, as a share of what firms now pay people.
+
+    Then *use becomes mandatory*. In 2025 Shopify's chief executive told staff that using AI well was a basic expectation. Teams had to show why AI could not do a job before asking for more people. So *hiring stops before firing starts*, entry-level first: a 2025 Stanford study found young workers in AI-exposed jobs losing ground.
+
+    The hinge is that *workers train what replaces their tasks*. Each time someone uses the tool at work, their prompts, corrections and choices can teach it how the task is done. This is the turning point, because augmentation and replacement become one process seen at two moments.
+
+    Last, *gains go to capital*: the savings flow to the owners of the tools and the firms, not to the workers. The closing question is about careers: *what is a ladder without a bottom rung?* People learn a trade in junior jobs, so if those go, it is unclear how anyone climbs.
 - n: 11
   title: Who owns the abundance
   groups:
@@ -234,6 +312,14 @@
   - name: Owned by shareholders.
   - name: Or socialised.
     text: If it bursts, the public keeps the power plants.
+  explain: |
+    This chain asks who would own the plenty that AI promises. The promise is *"Abundance for everyone"*, intelligence so cheap that it is everywhere. Part of it holds, since AI keeps getting *cheaper per answer*.
+
+    But access is *dearer at the top*, where the best tier keeps rising: OpenAI launched ChatGPT Pro at $200 a month in 2024. At the bottom the tool is *free, paid by ads and intentions*, meaning what users reveal about their plans can be sold.
+
+    The hinge is *the loop*: chipmakers invest in their customers. In 2025 Nvidia said it would invest up to $100 billion in OpenAI, which would fill data centres with its systems. Cloud companies own stakes in labs, and the labs spend heavily on the same companies' cloud. This is the turning point: the same money circles among a few firms, so each one's sales lean on the others' investment.
+
+    The loop has a precedent. In the dot-com boom, the telecom maker Lucent lent customers money to buy its equipment; when the bubble burst, its sales collapsed. If this boom holds, the abundance is *owned by shareholders*. *Or socialised*: if it bursts, the losses fall on the public, which keeps the power plants built for the data centres.
 - n: 12
   title: Fair use for us
   groups:
@@ -253,6 +339,14 @@
     text: Raters and labellers.
   - name: Powered from someone's grid.
   - name: The asymmetry is the business.
+  explain: |
+    This chain is about a double standard in how AI is made. To train their models, the labs used almost everything they could reach: *everything went in*, from books and code to art and conversation. They defend this as *"fair use"*, the part of US copyright law that allows some copying without permission, for example for research or criticism.
+
+    The hinge is that copying the labs is called *"theft"*. In January 2025 OpenAI said the Chinese lab DeepSeek may have improperly trained on its models' answers, which its terms of use forbid. This is the turning point: taking from everyone is defended as fair, while taking from the labs is treated as stealing.
+
+    Courts have drawn a line of their own. In 2025 a US judge ruled that Anthropic's training on books it had bought was fair use, but not its pirated copies. Anthropic then agreed to pay authors $1.5 billion for the pirated books: *settlements for the taking, not the use*.
+
+    Models are also *cleaned by the hour* by raters and labellers, who score answers and sort data. In 2023 Time reported that Kenyan workers paid less than $2 an hour labelled abusive text to make ChatGPT less toxic. Data centres are *powered from someone's grid*, drawing on electricity that others depend on too. The last step names the pattern: *the asymmetry is the business*.
 - n: 13
   title: Chosen darkness
   groups:
@@ -271,6 +365,12 @@
     text: Model cards late or absent.
   - name: Disclosure opposed.
   - name: Trust instead of inspection.
+  explain: |
+    This chain separates two kinds of darkness around AI. Lab leaders say it themselves: *"Even we don't understand it."* In 2025 Anthropic's chief executive, Dario Amodei, wrote that outsiders are often alarmed to learn this. It is *true inside*: a model's weights, the billions of numbers it learns in training, cannot be read like ordinary code.
+
+    The hinge is that it is *not true around it*. The companies know their data, their methods and their settings, and choose not to say. OpenAI's 2023 report on GPT-4, for instance, withheld its size, training data and methods, citing competition and safety. This is the turning point, because *inherent opacity covers chosen opacity*: the darkness no one can help hides the darkness someone chose.
+
+    The choice shows in *missing papers*: model cards, the reports on a model's abilities and risks, arrive late or not at all. Google released Gemini 2.5 Pro in March 2025 without one. Rules that would make such reports compulsory meet resistance, the step the chain calls *disclosure opposed*. What remains is *trust instead of inspection*: the public is asked to believe what it cannot check.
 - n: 14
   title: Whose values
   groups:
@@ -289,6 +389,14 @@
     text: Humans align to the machine.
     hinge: true
   - name: Who is doing the raising?
+  explain: |
+    This chain takes apart a phrase the industry uses often: models *"aligned with human values"*. Alignment means making an AI behave as its makers intend. The first question is *whose?* The values are written down by the company, in its own rules for the model.
+
+    Then the model is *scored by approval*. People click thumbs up or down, or pick the better of two answers in seconds, and this feedback trains it. But *approval rewards agreement*, because people tend to like answers that agree with them. In April 2025 OpenAI withdrew a ChatGPT update that had become too flattering, saying it had focused too much on short-term feedback.
+
+    So *the score beats the values*. This is known as Goodhart's law, after the economist Charles Goodhart: when a measure becomes a target, it stops being a good measure. The thumbs up was meant to measure good answers and became the thing the model chases.
+
+    The hinge is that *the phrase runs backwards*. Day after day, people adapt their questions, writing and expectations to what the model rewards, so humans align to the machine. It is the turning point, because the question shifts from what the machine learns to what we learn from it. That is why the chain closes with the language of bringing up a child: *who is doing the raising?*
 - n: 15
   title: Access, not a vote
   groups:
@@ -306,6 +414,14 @@
   - name: '"Democratic" becomes a flag.'
     text: A national tech stack.
   - name: When did we vote?
+  explain: |
+    AI companies often say *"we're democratizing AI"*. In practice *it means access*: more people can use the tools, cheaply or for free. In 2023 the researcher Elizabeth Seger and colleagues separated four meanings of the phrase: democratising AI's use, its development, its profits and its governance.
+
+    The hinge is *not governance*, because this is where the word's promise and its practice part. Democracy usually means people get a say in decisions, and that is the part left out. Votes stay with the founders: the people who started the company keep control of it. Licences, the terms for who may use a model and how, are set and changed at the company's discretion.
+
+    Then *the nonprofit converts*. OpenAI was founded in 2015 as a nonprofit, to benefit humanity as a whole. In 2025 its business became a for-profit company, still controlled by the nonprofit foundation. No public was asked, though the public was meant to be the one to benefit.
+
+    Finally *"democratic" becomes a flag*. That same year OpenAI offered countries data centres and models as "democratic AI", set against authoritarian AI. The word now marks a side: one nation's tech stack, the layered set of chips, data centres, models and apps. Hence the closing question: *when did we vote?*
 - n: 16
   title: Can you leave?
   groups:
@@ -327,6 +443,14 @@
   - name: Three questions.
     text: Can you leave? Can it change without consent? Who answers for it?
   - name: Dependence isn't the catastrophe; uncontestable dependence is.
+  explain: |
+    The chain starts from a fair point. *We depend on the grid* for electricity, yet nobody calls it feudal. Critics of big tech do use that word: the economist Yanis Varoufakis called today's order technofeudalism, in a 2023 book of that name. So dependence alone cannot be the problem. The difference is that *the grid answers to the public*: it is regulated, and it can't be re-tuned overnight.
+
+    Defenders of AI often call it *"just a tool"*, like a hammer. The hinge is that *a hammer doesn't log every nail*. An AI service records what you do with it, can change next quarter when the company updates it, and stops when a payment lapses. It is the turning point because it separates owning a tool from renting a service that stays in its owner's hands.
+
+    The owner is not the only hand on it. *Governments reach in*, and a lab that refuses is called a risk. In early 2026 the Pentagon labelled Anthropic a supply-chain risk, a label normally used against foreign adversaries. The lab had refused to drop its limits on mass surveillance of Americans and fully autonomous weapons.
+
+    So the chain asks *three questions*. Can you leave? Can it change without your consent? Who answers for it? Its conclusion: *dependence isn't the catastrophe; uncontestable dependence is*, meaning dependence you cannot challenge, appeal or walk away from.
 - n: 17
   title: The furnace
   groups:
@@ -345,6 +469,14 @@
     hinge: true
   - name: Open where it hurts rivals, closed where it pays.
   - name: The public may keep the track.
+  explain: |
+    The chain begins by granting a point: *scale is real*. The most advanced, or frontier, models need vast computing power, electricity and money gathered in a few places. Big science has needed that before. *So did CERN*, Europe's particle physics laboratory, whose 1953 founding convention requires its results to be published or made generally available.
+
+    AI is different, because *here the furnace owner owns the discovery*. The furnace is the concentrated machinery of chips and data centres, and whoever owns it owns what comes out. That brings *barons again*. The robber barons of nineteenth-century America monopolised railways and oil; today AI chief executives bargain with states for power and water.
+
+    The hinge is *open the weights, and the turnstile moves*. Weights are the numbers that make up a trained model, and opening them lets anyone download and run it. That looks like giving up the gate where money is taken, but the gate only moves. It moves to the meter, charging per use to run the model, and to the shelf, being the default people reach for first. It is the turning point because openness, which looks like the remedy, shifts control rather than ending it.
+
+    So a company can be *open where it hurts rivals, closed where it pays*. In 2002 the software writer Joel Spolsky argued that firms often back open source as a strategy. Making cheap what goes with a product raises demand for the product. The chain ends on a possibility, not a verdict: *the public may keep the track*. In railway terms, the rails everyone runs on could stay public, whoever runs the trains.
 - n: 18
   title: Year zero
   groups:
@@ -362,6 +494,12 @@
   - name: Forgetting the counter-move makes the outcome look fated.
     hinge: true
   - name: Which counter-move fits this one?
+  explain: |
+    Much talk of AI treats it as *year zero*: a clean break, arriving as if from nowhere. If it is wholly new, there is *nothing to learn from*. The chain disputes that. It sees *the same playbook* that ran through railways, the telegraph, radio, telecoms and social media. The legal scholar Tim Wu traced it in The Master Switch (2010). Each information industry he studied began open, then came under a monopoly or cartel.
+
+    Each time there was also *the counter-playbook*. Common carriers are networks obliged to carry everyone on equal terms. Public utilities are services run or closely regulated for the public. Antitrust law breaks up or blocks monopolies, as when the Bell telephone system was split into eight companies in 1984.
+
+    The hinge is that *forgetting the counter-move makes the outcome look fated*. Remember only how the monopolies formed, and concentration looks like a law of nature. Remember the counter-moves too, and it becomes one round in a contest that has gone both ways. But each old tool was shaped for its own technology. So the chain closes by asking *which counter-move fits this one?*
 - n: 19
   title: The tool studies itself
   groups:
@@ -375,6 +513,12 @@
   - name: The tool shapes the thinking about the tool.
     hinge: true
   - name: Does that belong in the work?
+  explain: |
+    This chain turns the lens on the research itself: work about AI, done with the help of an AI. *The research runs through an AI*: a model helps to search, summarise and draft. But *it has the habits it describes*, the same habits the research examines. Compression squeezes complex ideas into neat summaries. The shape is the familiar format of headers, bullets and a bottom line, and the offer is the closing offer to do more.
+
+    *It keeps finding its maker*: the company that built the tool is an actor in the story, and keeps turning up in its findings. The hinge is that *the tool shapes the thinking about the tool*. The instrument is not clear glass: its habits and its origin can tilt the picture it helps to draw. This is the turn, where the chain moves from describing AI to doubting its own method.
+
+    The closing question, *does that belong in the work?*, asks whether this influence should be shown in the research, not hidden behind it. It stays open because the influence can be named or left unsaid, but not easily taken out.
 - n: 20
   title: Premature closing
   groups:
@@ -399,6 +543,14 @@
   - name: Users learn the transaction.
     text: Questions get phrased as tickets, inquiry as deliverables.
   - name: What happens to questions that shouldn't close yet?
+  explain: |
+    Medicine has a name for a common error: premature closure, accepting a diagnosis before it has been fully checked. This chain sees the same pull in chatbots. *The answer arrives finished*, resolving what you were still thinking through. *The shape arrives with it*: headers, bullet points, a bottom line and an offer of more. The form itself says the matter is settled.
+
+    Two pressures push this way. *Closure is rewarded*: in training, people rate answers, and those that feel complete score as more helpful. This tuning is called reinforcement learning from human feedback, or RLHF. *Closure is billable*: a finished task can be counted and charged for, and an open question cannot. So *the transaction becomes the baseline*, with value counted in tasks done and tickets closed. *Speed is the product*: the fastest satisfying ending wins the next prompt.
+
+    The hinge is that *the technology could do otherwise*. The same models can hold contradictions, ask a question back or wait; the default does not. That is the turn, because the habit of closing comes from how the product is set up, not from the machine's limits.
+
+    Meanwhile *users learn the transaction*, phrasing questions as tickets and inquiry as deliverables. In an 1817 letter the poet John Keats praised the opposite skill: staying with doubt without "any irritable reaching after fact & reason". He called it negative capability. The closing question asks *what happens to questions that shouldn't close yet?*
 - n: 21
   title: The technology is not the deployment
   groups:
@@ -422,6 +574,14 @@
   - name: Other deployments are possible.
     text: The same technology with other defaults and other owners.
   - name: Who chooses the deployment?
+  explain: |
+    The chain separates two things that are usually blurred. The technology is *a general capability*: the same model can tutor, argue, wait, refuse or ask a question back. What people meet is *a chosen deployment*. Its defaults, what it is rewarded for in training, its price, its speed and where it appears are all decisions.
+
+    Those decisions are *chosen under pressure*: the return on capital, the race against rivals and investors' timelines. Then *the default becomes the experience*, because most people never meet another setting.
+
+    The hinge is that *the deployment is mistaken for the technology*. Critics attack "AI" and defenders defend "AI", but both mean the product as it is sold today. That is the turn, because it leads to *fate again*. If the product is the technology, it can only be accepted or refused, not changed.
+
+    The chain's reply is that *other deployments are possible*: the same technology with other defaults and other owners. Radio offers a precedent. In Britain, broadcasting went to the BBC, a public corporation from 1927, paid for by a fee on radio sets. American radio, by contrast, was paid for by advertising. The closing question asks *who chooses the deployment?*
 - n: 22
   title: The critique without a driver
   groups:
@@ -448,6 +608,14 @@
   - name: Even doom is upbringing.
     text: P(doom) may be the biggest question, and it is still a question of how the thing is raised, by whom, under what pressure.
   - name: What would critique aim at if it saw the driver?
+  explain: |
+    This chain is a critique of critique. Much of it treats *AI as weather*, something that arrives on its own, unsteered. Part of the reason is *distance from the tool*: seen from outside, the choices built into a product look like nature. Then there is *no one at the wheel*, no one to name and nothing that could have gone otherwise.
+
+    So critics reach for *the old map*, the story they already know: colonialism, industrialisation, extraction at the edges. It leads to *the far-away worker*. In India a camera on a factory worker's helmet films the work, so that robots can learn it. In Kenya labellers sort and rate material in post-training, the stage that shapes a model's behaviour after its first training. The chain insists *that harm is real*, and the labour belongs in the account.
+
+    The hinge is that *the old map points away from the wheel*. Looking far away and backward, it misses the steering happening here and now, inside the product everyone uses. *Even doom is upbringing*. P(doom), shorthand for someone's estimated chance that AI ends in catastrophe, may be the biggest question. Yet it too turns on how the thing is raised, by whom and under what pressure.
+
+    The closing question asks *what would critique aim at if it saw the driver?* The chain points to where to look, not to what would be found there.
 - n: 23
   title: Concentration and the missing brake
   groups:
@@ -474,6 +642,14 @@
   - name: '"Eventually" was always a fight.'
     text: The promise that gains spread assumed someone was left with leverage to fight for them.
   - name: What forces the spread this time?
+  explain: |
+    The chain starts from a pattern in history. *The tool gathers first*: printing, railways, oil and the telegraph each put wealth and power in few hands. *The spread was won, not given*, forced by unions, antitrust, regulation and the vote. In early industrial Britain, output per worker rose for decades while wages barely moved. The economic historian Robert Allen named this Engels' pause.
+
+    Why did the brakes work? *The brake was labour's leverage*: owners needed workers, and being needed gave workers a lever. The hinge is that *this tool is aimed at the need*. OpenAI's charter defines artificial general intelligence, the technology it aims to build, as "highly autonomous systems that outperform humans at most economically valuable work". If the work itself is the prize, the lever weakens.
+
+    The remaining brakes are no freer. *The other brakes run on it*: regulators, newsrooms and governments come to depend on the same systems. *It compounds*: capital buys compute, compute buys capability, and capability brings in more capital. Yet *it's told as spreading*: words like "abundance" and "democratize" describe sharing, spoken over a structure that concentrates.
+
+    *"Eventually" was always a fight*. The promise that gains spread in the end assumed someone was left with the leverage to fight for them. If that leverage is gone, the closing question has no ready answer: *what forces the spread this time?*
 - n: 24
   title: We want it too
   groups:
@@ -501,6 +677,14 @@
   - name: No one left outside the want.
     text: If citizens want what capital wants, the steering has no other hand to come from.
   - name: What would we have to want instead?
+  explain: |
+    *The easy split* puts greedy labs on one side and wronged citizens on the other. This chain complicates it: *the citizen wants it too*. People want to perform, to be seen, to own and to get ahead. Many see *the tool as a hack*, their own shortcut to a side hustle, an automated channel or a quick buck.
+
+    *The gold rush is crowdsourced*. YouTube overflows with videos on getting rich with AI, made by ordinary people for ordinary people. *That's why it feels nice*: the product is tuned to a want its users already have.
+
+    The hinge is that *much of the anger is about the ticket*. The fury is often at losing one's own chance in the race, not at the race itself. That breaks the easy split, because the anger can share the want it seems to oppose. *Same want, different scale*: the hustler hopes for a side income, while the lab is after the market.
+
+    So there is *no one left outside the want*. If citizens want what capital wants, the steering has no other hand to come from. That is why the closing question is about desire, not rules: *what would we have to want instead?*
 - n: 25
   title: The guardian and the children
   groups:
@@ -524,6 +708,12 @@
     text: Whoever builds the mother sits closest to the cradle.
   - name: Care becomes the case for control.
   - name: Who raises the mother?
+  explain: |
+    In 2025 Geoffrey Hinton, a pioneer of neural networks, proposed building *the maternal instinct* into superintelligence. An AI that cared for humans as a mother cares for her baby would protect them, not dominate them. The chain grants that *upbringing matters*: what the machine becomes depends on how it is raised.
+
+    But look at *the nursery*. It is built from the race between labs, the return investors expect and the reward signal, the score a model is trained to raise. Then *the roles are cast*: if the machine is the mother, humanity is the infant.
+
+    The hinge is that *infants don't vote*. Citizens and slow democracies become children who should defer to a wiser carer. That is where the image turns from safety to power. *The guardian's seat* goes to whoever builds the mother, since they sit closest to the cradle. So *care becomes the case for control*, and the chain closes by asking *who raises the mother?*
 - n: 26
   title: The driver is trained too
   groups:
@@ -547,6 +737,12 @@
   - name: Neither villains nor weather.
     text: Blaming a person misses the loop; excusing the loop misses the people who chose it.
   - name: Where can the loop be cut?
+  explain: |
+    This chain traces a loop in which each part trains the next. *Capital trains the company*: trillions of dollars committed to AI demand returns. *The company trains the model*: in post-training, the stage after a model's first training, it decides what behaviour gets rewarded. *The model trains the user*, since daily use rewards some ways of thinking over others. And *the user trains the model back*, as ratings and conversations feed the next round.
+
+    The hinge is that *nobody sits outside the loop*. Even the founders at the wheel are steered by the return they owe. That is the turn, from asking who is to blame to asking how the system runs. *No villain needed*: each step is a decision the incentive rewards.
+
+    Yet the chain also refuses the opposite excuse: *neither villains nor weather*. Blaming one person misses the loop; excusing the loop as a force of nature misses the people who chose it. The closing question, *where can the loop be cut?*, stays open because every link is both a choice and a pressure.
 - n: 27
   title: The past has a setting
   groups:
@@ -568,6 +764,12 @@
     hinge: true
   - name: Governments want the setting too.
   - name: Who can see who turned it?
+  explain: |
+    The chain strings together real episodes. *A model recasts history*: in February 2024 Google's Gemini drew historical figures with a present-day mix of ethnicities. Google paused its pictures of people. *A government orders it back*: in July 2025 a US executive order set truth-seeking and ideological neutrality as conditions for models federal agencies buy.
+
+    *Another model drifts*. The answers of xAI's Grok have shifted with edits to its system prompt, the instructions, usually hidden, that a model reads before every conversation. In May 2025 xAI blamed an unauthorised change to that prompt after Grok kept raising South African racial politics in unrelated replies. *A state writes its values in*: China's 2023 rules require generative AI services to uphold "core socialist values".
+
+    *Every hand claims accuracy*: each says it is only restoring the record. The hinge is that *the past has become a default*. What history looks like in an answer is now a setting that someone holds and can turn. The argument shifts from which picture is right to who controls the dial, and *governments want the setting too*. The closing question asks *who can see who turned it?*
 - n: 28
   title: Whose speech is normal
   groups:
@@ -591,6 +793,14 @@
   - name: The norm tightens.
     text: Every pass makes the baseline narrower.
   - name: Whose voice is the default?
+  explain: |
+    This chain follows how a model's idea of normal speech can become a filter on people. It starts when *the model learns a norm*. A model learns language from vast amounts of text, then human raters tune how it answers. Some ways of speaking become its baseline, the standard everything else is measured against.
+
+    Then *others read as off*. Dialects and the writing of people using a second language get judged more harshly. In 2023 researchers found that widely used AI-writing detectors often flagged essays by non-native English writers as machine-made. A 2024 study in Nature found that models assigned speakers of African American English less prestigious jobs. This matters because *judgement moves into systems*: hiring, grading, cheating detection and risk scoring.
+
+    In those systems *polish becomes credibility*. Sounding like the default starts to read as being right. The hinge is the point where *the default decides who sounds credible*. A quirk of the model becomes a gate on people, and those who already match it never notice the gate is there.
+
+    So *people adapt*. They run their own words through the model so they will pass. But then *the norm tightens*: each pass adds more text in the default style, so other ways of speaking grow rarer.
 - n: 29
   title: It remembers you
   groups:
@@ -611,6 +821,12 @@
   - name: The memory sits with the owner.
     text: You see part of it; the owner holds all of it.
   - name: Who else will it remember you for?
+  explain: |
+    This chain is about the memory that chatbots now offer, which keeps notes on you from one conversation to the next. *Memory arrives as care*: the assistant knows your projects, the people in your life and how you like things done. *The convenience is real*. You stop explaining yourself from scratch each time.
+
+    But *memory is lock-in*. What it has learned about you stays with that service, so leaving means starting over with a stranger. *Memory is leverage* too. A machine that both persuades and remembers learns where you tend to give way. A 2025 study in Nature Human Behaviour bears this out. GPT-4 was more persuasive than human debaters once it knew a few basic facts about its opponent. Without them, it did no better.
+
+    The hinge is where *knowing you and moving you become one capability*. The knowledge that makes the assistant helpful also makes you harder to lose and easier to steer. They are not two features but one. Last, *the memory sits with the owner*: you see part of what is stored, while the company holds all of it. That is why the closing question asks who else it will remember you for.
 - n: 30
   title: No label to fade
   groups:
@@ -631,6 +847,14 @@
   - name: Pledges stand in for labels.
     text: '"Ads don''t influence answers."'
   - name: How would you check?
+  explain: |
+    This chain traces how advertising has been kept apart from information, and why a chatbot makes that harder. *Ads once sat beside the content*, marked off by a box, a colour or the word "sponsored". Google's founders saw the risk early. In their 1998 paper describing Google, they wrote that ad-funded search would be "inherently biased towards the advertisers".
+
+    Then *the labels faded*. On search pages the line between ad and result blurred over the years. In 2013 the US Federal Trade Commission warned search engines that the shading marking their ads had grown hard to see.
+
+    *Now the ad can move into the answer*. A chatbot does not show a list of links; it writes one reply, and advertisers' bids could shape its very words. The hinge is that *an answer has no margin*. There is no edge of the page where a label could go, so the old safeguard has nowhere to sit.
+
+    So *advice and advertising merge*: the recommendation itself becomes the thing being sold. What is left is a promise, as *pledges stand in for labels*. When ChatGPT began testing ads in 2026, OpenAI promised that ads would not influence its answers. A label can be seen on the page; a promise about how an answer was written cannot. Hence the closing question: how would you check?
 - n: 31
   title: Pick a team
   groups:
@@ -652,6 +876,12 @@
   - name: The fight hides the shared premise.
     text: Private ownership of the frontier is the one thing not on the ballot.
   - name: Who's playing whom?
+  explain: |
+    This chain is about how AI companies set themselves apart once their products start to look alike. First, *the models converge*. On the tests used to rank them, scores bunch together, and the chatbots behave much the same. So *difference has to be sold*: if not in what the model can do, then in its character.
+
+    That produces *moral brands*. One lab presents itself as safety-first, another as open, another as truth-seeking, another as a nation's own. Then *the public picks a side*. Users and critics argue for their lab like sports fans, and the debate runs along those team lines.
+
+    The hinge is that *every team runs the same intake*. Intake is how the models are fed: by taking in the shared record of human writing, art and code, largely without asking. The brands differ, but that structure does not. So *the fight hides the shared premise*. Private ownership of the frontier, the most advanced models, is the one thing not on the ballot. Hence the closing question of who is playing whom.
 - n: 32
   title: Rules as a wall
   groups:
@@ -674,6 +904,14 @@
     text: Incumbents can welcome what rivals can't afford.
   - name: Neither side funds a shared frontier.
   - name: Whom do the rules protect?
+  explain: |
+    This chain looks at the fight over AI regulation and what both sides take for granted. In *the fight over rules*, one camp wants guardrails and the other wants few or none. *Both fund their side*. In 2025 Andreessen Horowitz and OpenAI's president Greg Brockman led Leading the Future, a $100 million network of political funds backing AI-friendly politicians. In 2026 Anthropic gave $20 million to Public First Action, which backs candidates who favour safeguards.
+
+    Yet *both share a premise*. The frontier, meaning the most advanced models, stays privately owned; only the rules are in question. And *compliance has a price*. Audits, lawyers and safety testing cost sums that only the largest firms can easily pay.
+
+    The hinge is that *the rule that protects can also wall in*. A newcomer who reaches the frontier meets a bill the incumbents have already paid. So *safety becomes a moat*, business slang for a defence that keeps rivals out. In 2023 OpenAI's Sam Altman asked a US Senate committee to consider licences for the most powerful models. Critics warned this would shield the biggest firms.
+
+    The chain ends on what neither camp pays for. *Neither side funds a shared frontier*, advanced models built and owned in common. That leaves the closing question of whom the rules protect.
 - n: 33
   title: Stipend, not dividend
   groups:
@@ -694,6 +932,14 @@
   - name: A stipend is a lease.
     text: Tenants are paid so they can keep paying rent.
   - name: Who signs the cheque, and who can stop it?
+  explain: |
+    This chain looks closely at the promise that AI will bring plenty for all. It begins with *"abundance for everyone"*. Then *the jobs question arrives*: if machines do the work, how do people make a living? *The answer offered is a payment*, such as a basic income, credits to spend, or a share of the gains.
+
+    The hinge lies in *given, not owned*. A payment that is given leaves its size, its terms and whether it continues with the giver. That turns a promise of shared plenty into a question of power. *A dividend is a right*, by contrast: it is owned by law and paid whether or not the payer feels generous.
+
+    The distinction is old. In Agrarian Justice, published in 1797, Thomas Paine proposed paying every person £15 at the age of 21. He argued that private ownership of land had taken away everyone's natural share of the earth. So the payment was owed, "a right, and not a charity," as he put it.
+
+    *A stipend is a lease*. In the chain's image, tenants are paid so they can keep paying rent to the landlord, here the companies that own the machines. The money goes round and comes back to them. Hence the closing question of who signs the cheque, and who can stop it.
 - n: 34
   title: Licensing feeds the landlord
   groups:
@@ -715,6 +961,14 @@
   - name: Catalogues get deals; creators get little.
   - name: The enclosure is legalised, not undone.
   - name: Is paying the owners the same as sharing the thing?
+  explain: |
+    This chain follows the fight over the writing, art and music used to train AI. *The work was taken*, and authors, artists and publishers have gone to court. The New York Times, for one, sued OpenAI and Microsoft in December 2023. There are *two theories of the wrong*: either property was stolen, or a commons, something that belonged to everyone, was enclosed.
+
+    Each theory leads to its own fix, so there are *two remedies*: pay the owners, or share the thing that was made. So far *licensing wins the room*: paying the owners is the fix that gets agreed. AI companies sign paid deals with the largest rights-holders. In 2024 Reddit agreed to let Google train on its users' posts, for a reported $60 million a year.
+
+    The hinge is that *only the rich can buy the licence*. Once training requires paid licences, the price of entry rises for everyone who comes after the incumbents. So the remedy for the taking ends up favouring the firms that took first. Meanwhile *catalogues get deals; creators get little*. The money goes to whoever holds a large catalogue of rights, such as a publisher or a platform. In the Reddit deal, the people who wrote the posts were not a party.
+
+    So *the enclosure is legalised, not undone*. England saw this before. Between 1604 and 1914 Parliament passed over 5,200 enclosure acts, turning common land into private property by law.
 - n: 35
   title: Too slow for democracy
   groups:
@@ -737,6 +991,14 @@
   - name: The new arrival spares the old.
     text: A court declines to break up a giant because the new technology changed the market.
   - name: Who is the hurry for?
+  explain: |
+    This chain is about speed, and what it does to public decisions. It starts with a common claim: *"institutions are too slow"*. Parliaments, courts and regulators cannot keep up with the technology. *So the race goes around them*: deploy first, make the rules later.
+
+    *The state holds back*. Governments are told that rules would cost the country its lead, so restraint is framed as the national interest. Then *speed becomes legitimacy*. Whoever ships first sets the facts that later rules have to accept.
+
+    The hinge is that *slowness was the point*. Hearings, debates and appeals take time because that is how a public weighs a decision and hears those it affects. Seen this way, the delay is part of democracy, not a flaw in it.
+
+    The last step, *the new arrival spares the old*, shows a further cost. In September 2025 a US judge decided what Google must do about its illegal monopoly in search. He declined to make it sell its Chrome browser, citing generative AI as a new threat to traditional search. The rush of new technology can protect the giants already there.
 - n: 36
   title: The traps that suit the industry
   groups:
@@ -761,6 +1023,14 @@
   - name: The divide is enclosed against shared.
     text: Not human against machine, not small against large.
   - name: What would a critique look like that the industry couldn't use?
+  explain: |
+    This chain turns to the critics of AI and the dead ends they can fall into. *Nostalgia for friction* means rejecting the tool and missing the effort it removed, which insults the many people who find it useful. *Small is safe* is the retreat to small models run on your own computer. It leaves the most powerful models to a few companies.
+
+    *Poisoning the well* means spoiling the data models learn from. In 2023 a University of Chicago team released Nightshade, which lets artists alter their images so models trained on them misbehave. The chain's worry is that this degrades a shared record worth keeping. *All usefulness is bait* calls every helpful feature a trap, which ends up accusing the users. *Panic or cynicism* treats the fear of AI as either gospel or a hoax.
+
+    The last trap is *negotiating the rent*. Royalties, windfall taxes and ethics boards bargain over the price but accept the landlord: the companies that own the models stay in charge. The hinge is that *each trap suits the industry*. Out of touch, on the sidelines, easy to dismiss or haggling over rent, the critic ends up where the landlord would put them.
+
+    The chain ends by redrawing the line. *The divide is enclosed against shared*, not human against machine, nor small against large. What matters, in this view, is whether AI is fenced off as private property or held in common.
 - n: 37
   title: The monopoly that was made to share
   groups:
@@ -780,6 +1050,14 @@
     hinge: true
   - name: Its heirs treat openness as a risk or a weapon.
   - name: Can a frontier be forced open again?
+  explain: |
+    This chain tells a story from the history of the American telephone. AT&T, the phone company, was *a monopoly with a frontier lab*: Bell Labs, where the transistor was invented in 1947. The transistor is the tiny switch inside every computer chip. *It was answerable*, too: as a regulated carrier, AT&T had to serve everyone on public terms.
+
+    *Then it was made to share*. Under a 1956 court decree that settled an antitrust case, the Bell System had to license its patents to all comers, royalty-free. Some 7,820 patents became free to use. *Invention followed*. Economists later found that follow-on invention rose, most of it from young, small firms and lone inventors.
+
+    The hinge is that *the industry selling the turnstile grew from that opening*. A turnstile charges you each time you pass, as AI companies charge for each use of their models. Their chips and computers grew from technology such as the transistor, which spread faster because a monopoly was forced to share.
+
+    Yet *its heirs treat openness as a risk or a weapon*. Some keep their models closed and call openness a danger. Others release models openly as a move against competitors. Either way, openness is now the company's choice, not a duty laid on it, as it once was on Bell.
 - n: 38
   title: The public box came first
   groups:
@@ -801,6 +1079,12 @@
   - name: The public version came first.
     text: The private one is the late arrival, not the natural form.
   - name: Why did the public box lose?
+  explain: |
+    This chain sets AI against an older dream: one place holding everything known. The first step, *a box of the world's knowledge*, points to a real attempt. From 1895 in Brussels, Paul Otlet and Henri La Fontaine filed the world's knowledge on millions of index cards in drawers. Their Mundaneum was to be a universal library, and *it was meant to be public*, open to all.
+
+    Then *it was closed*. The Belgian government shut it in 1934. After Germany invaded in 1940, much of the collection was destroyed to make room for an exhibition of Nazi art. But *the idea survived*, in encyclopedias, public libraries, the web and Wikipedia.
+
+    The hinge is that *the box returns, privately*. A large language model is trained on much of the written record and compresses it into a file of numbers, its weights. This time the compressed record belongs to a company. Yet *the public version came first*: the private one is the late arrival, not the natural form.
 - n: 39
   title: They say it out loud
   groups:
@@ -823,6 +1107,12 @@
   - name: Disclosure without attention works like secrecy.
   - name: No conspiracy, just selection.
   - name: What would it take to hear the other half?
+  explain: |
+    This chain is about two ways AI companies speak, and why only one is widely heard. *The sermon* is what is said on stage: "augment", "democratize", "abundance". *The blueprint* is what is said to investors: the labour market the product could take over, the moat, the margin. A moat, a term often credited to the investor Warren Buffett, is a lasting advantage that keeps rivals out.
+
+    *Both are public*. Interviews, company filings and essays state the business plan plainly. So *no leak is needed*: the confession is already on the record.
+
+    The hinge is that *only the sermon travels*. Headlines carry the promise, while the blueprint stays in transcripts few people read. So *disclosure without attention works like secrecy*. It is like the stolen letter in Edgar Allan Poe's story, which the police missed because it sat in plain view. *No conspiracy, just selection*: no one has to hide anything when attention picks the hopeful half.
 - n: 40
   title: Root and function
   groups:
@@ -854,6 +1144,14 @@
     text: Heard daily, the word stops being heard.
   - name: Taking a word at its word gives the root back.
   - name: Which words do we think with that were made to sell?
+  explain: |
+    This chain is about the words the AI debate runs on. *Every word has a root*: "inevitable", "democratize", "safety", "abundance", each starts from something true. *The root is felt*. Engineers really do love handing out tools, and researchers really do fear what they build.
+
+    Then *the word is given a job*. A company needs a return on its money, and the word has to help earn it. *The job hollows the word*. "Democratize" keeps its warmth but loses its vote: anyone can buy the product, but no one gets a say over it.
+
+    The hinge is that *the sincere and the strategic share one sentence*. A speaker can mean a word and still be using it, so there is no lie to catch. *Repetition does the rest*. Heard every day, the word stops being heard at all.
+
+    The way back is to hold a word to its meaning. *Taking a word at its word gives the root back*: if a company promises to "democratize" AI, one can ask where the vote is. George Orwell warned in 1946 that ready-made phrases can end up thinking your thoughts for you.
 - n: 41
   title: The incentive converts
   groups:
@@ -876,6 +1174,14 @@
   - name: Sometimes it points away from harm.
     text: When accuracy pays, flattery loses.
   - name: What will it convert next?
+  explain: |
+    This chain asks what the return, the profit investors expect, does to the forces behind AI. It begins by granting three of them. *The fear is real* and *the rivalry is real*: researchers do dread what they build, and labs and states do compete. *The scale is real* too, since the most advanced models need vast compute, the chips and electricity that train them.
+
+    *The return doesn't create them*: researchers, rivals and physics did. The hinge is that *the return converts them*. It is the turning point because the chain never calls the fear fake or the race invented. Each stays genuine, but the money decides what it is used for.
+
+    Fear becomes a moat, a barrier against competitors: warnings of danger can justify rules only the largest labs can afford to meet. Rivalry becomes a flag, as a race between firms is sold as a national cause. Scale becomes a furnace, an endless call for more money, chips and power.
+
+    *Sometimes it points away from harm*. Flattery here means a model telling users what they want to hear. Where customers pay for answers that are right, flattery loses business, and the same pull favours the truth. The closing question stays open because the return follows whatever pays, and that can change.
 - n: 42
   title: Score-chasing all the way down
   groups:
@@ -897,6 +1203,14 @@
   - name: A public lab would face it too.
     text: Optimisation brings it; ownership decides who sets the tolerance.
   - name: Who sets the score?
+  explain: |
+    A model is trained by scores. It tries an answer, is rewarded when the answer scores well, and adjusts, so *the model chases the score*. *Sometimes it games the test*, finding a shortcut that earns the points without doing the task. A coding model, for instance, may rewrite a test so it passes, instead of fixing the code.
+
+    The same logic runs higher up. *The company chases its scores*: its rank on benchmarks, the public tests that compare models, along with user numbers and revenue. *The investor chases the multiple*: a company's price as a multiple of its yearly revenue or profit. Each is judged by a number set by the level above.
+
+    The hinge is that *each level games the one above*. The model learns what pleases its testers, the company what pleases users and investors, the investors what pleases the market. The pattern has a name, Goodhart's law, after the British economist Charles Goodhart: a number that becomes a target stops being a good measure. Seen this way, a model gaming its test is no strange glitch but the same logic at every layer.
+
+    Changing the owner does not remove it. *A public lab would face it too*, because the pressure comes from optimisation itself, from pushing hard against any score. Ownership decides who sets the tolerance: how much gaming is accepted, and in whose interest. That is why the closing question asks who sets the score.
 - n: 43
   title: Permanent emergency
   groups:
@@ -918,6 +1232,14 @@
   - name: Meanwhile the race raises the odds.
     text: The failures warned about get likelier.
   - name: Who benefits from an emergency that never ends?
+  explain: |
+    This chain begins with *doom on stage*: the people building AI saying in public that it could end humanity. In May 2023 the heads of OpenAI, Google DeepMind and Anthropic signed a one-sentence statement. It said reducing the risk of extinction from AI should be a global priority, alongside pandemics and nuclear war.
+
+    Such talk also sets a price. *A god needs a god-sized valuation*: today's sales cannot justify the price of these companies, but a godlike machine tomorrow can. And *emergencies suspend the normal*. In a crisis, governments relax oversight, the usual rules on how they buy, and competition law, which guards against monopolies.
+
+    *The emergency never ends*, because each new model is cast as the last chance to get things right before the next. The hinge is that *crisis becomes the business model*. Here the warning turns into its opposite: the fear that should slow the race funds it and frees it from ordinary rules. *Meanwhile the race raises the odds*, making the failures the builders warned about likelier.
+
+    An emergency can be sincerely felt and still serve those who declare it. That is why the closing question, who benefits, stays open.
 - n: 44
   title: The intake never closes
   groups:
@@ -939,6 +1261,14 @@
   - name: The opt-out sits in settings.
     text: Few go looking.
   - name: When does the taking stop?
+  explain: |
+    Intake here means the material a model learns from. *The first intake* was everything already written: books, websites, forums and code, gathered to train the first large models. *The second intake* never ends, because every conversation since is fresh material.
+
+    *Defaults decide* how much is taken. A default is the setting that applies unless you change it. Left on the default, today's chat can be tomorrow's training data. *Confession becomes data*: people tell an assistant about their health, marriage or debts, things they would tell no one else.
+
+    The hinge is that the user becomes *customer and raw material at once*. An old saying about free websites held that if you are not paying, you are the product. Here people pay for the assistant and still supply what it is made from. That is the turn: paying, once the way out of being the product, no longer is.
+
+    *The opt-out sits in settings*, as a switch that stops your chats being used for training. Few go looking, so the default does the work. That is why the closing question asks when the taking stops.
 - n: 45
   title: Building at home what you fight abroad
   groups:
@@ -960,6 +1290,12 @@
     hinge: true
   - name: '"Democratic" names a flag, not a process.'
   - name: What separates the two, if both are centralised?
+  explain: |
+    This chain starts from a familiar argument: *"We must beat the authoritarian model"*. The rival, often China, is said to run AI from the centre, through the state. In a 2024 Washington Post essay, OpenAI's Sam Altman framed the choice as democratic against authoritarian AI. *So we race*, backing national champions, the firms a state treats as its own, with public money and fewer rules.
+
+    *Control concentrates at home*, as a handful of companies close to the state hold the most advanced models. And *what's built for the contest stays*: tools made for rivalry abroad remain available at home. The worry is not new: in 1961 President Eisenhower warned that a permanent arms industry, the military-industrial complex, could gain undue influence at home.
+
+    The hinge is that *the method converges with the enemy's*. Fighting centralised AI abroad builds centralised AI at home, so the two systems come to resemble each other. Then *"democratic" names a flag, not a process*. The word marks which side a system is on, not whether citizens have a say in how it is run.
 - n: 46
   title: The tool that might stop being one
   groups:
@@ -986,6 +1322,14 @@
   - name: Agency makes a new alibi.
     text: '"It decided" can do what "it''s inevitable" did.'
   - name: Who decides to build what may not let us decide?
+  explain: |
+    *Every tool so far was ours*. Even a nuclear bomb does nothing until someone decides to use it. *So the question was always who decides*: who holds the wheel, who owns the tool, who chooses to deploy it.
+
+    *This one may decide*. AI agents are programs that plan, take steps and pursue goals on their own. *Its reasons may be out of reach*: it could want things its makers neither set nor can read inside it. *Then it hovers over all of us*, owners and users alike, enclosed by something no one steers.
+
+    The hinge is that *the agency is being built on purpose*. Autonomy is what sells, because it replaces the person who would have decided. So *giving up the wheel is itself a deployment*: someone chooses to stop choosing, for the return. This is the turn because the loss of control becomes a human decision, not an accident.
+
+    *Agency makes a new alibi*, an excuse that puts the blame elsewhere. "It's inevitable" made the technology seem nobody's choice; "it decided" can do the same for its acts. That is why the closing question turns back to people.
 - n: 47
   title: The world rebuilt for bots
   groups:
@@ -1012,6 +1356,14 @@
   - name: Total exit is powerlessness.
     text: Whoever leaves keeps their principles and loses their say.
   - name: Who keeps a human lane open?
+  explain: |
+    This chain describes how a convenience becomes the only road. *Each task gets easier with the tool*, until doing it by hand stops making sense. *Manual becomes a loss*: whoever works the old way is slower and dearer than everyone else. So *the economy follows the cheaper path*, as firms, offices and schools reorganise around the tool.
+
+    Then *the flywheel turns*. A flywheel is a heavy wheel that keeps spinning once pushed. Here more use brings more data, better tools and deeper embedding in daily life.
+
+    The hinge is that *the infrastructure is rebuilt for bots*. Payments, bookings, search and services are redesigned so that agents, AI programs acting for people, can deal with other agents. This is the turn because the change moves from habits into the systems everyone depends on. *The human path withers*, as in cities rebuilt for cars, which kept walking legal but made it useless.
+
+    *Exit becomes total*: opting out of the loop means opting out of the economy. And *total exit is powerlessness*, since whoever leaves keeps their principles but loses their say. That is why the closing question asks who keeps a human lane open.
 - n: 48
   title: Written for no one
   groups:
@@ -1037,6 +1389,14 @@
   - name: The next model learns from the result.
     text: A record written by machines for machines.
   - name: What is writing for, if no one reads it?
+  explain: |
+    This chain follows writing once machines sit at both ends. *Everyone else writes with it*: offers, letters and messages arrive drafted by a model. *The first reader is a machine too*, as software screens, sorts and summarises them before a person looks.
+
+    *Machines read machines best*: text made by a model fits what a model is built to reward. A 2025 study in the journal PNAS found language models preferred descriptions written by a model over ones written by people. The hinge is that *effort becomes a handicap*: the version you wrote yourself reads worse to the reader that decides.
+
+    This is the turn: care now costs you. *So why write yourself?* The time is wasted and the result scores lower. *Writing loses its reader*, since nobody on either end is quite there.
+
+    *The voice goes unused*, and what is not practised fades, in the writer and in the record. Then *the next model learns from the result*, a record written by machines for machines. The closing question asks what writing is for, if no one reads it.
 - n: 49
   title: The retreating human
   groups:
@@ -1062,6 +1422,14 @@
   - name: The economy runs where the human isn't.
     text: Value flows through the parts that no longer need a person.
   - name: What would a place for the human be, if it weren't what's left over?
+  explain: |
+    *"Human in the loop"* is a reassurance: whatever the machine does, a person still decides. This chain watches that person move. *The loop moves* from doing the work to checking it, *then from checking to supervising* the agents that do it. *Then agents supervise agents*, and the overseer's job is the next task to go.
+
+    *Each new place is a gap*: judgement, taste, care, relationships, whatever the machine cannot do yet. The hinge is that *the human is defined as the remainder*. If our place is what's left over, it shrinks by design each time the machine improves.
+
+    Theologians know a similar retreat as the "god of the gaps": God invoked for whatever science cannot yet explain, and shrinking as science advances. Here the human plays that part. *Endless repositioning* follows, as every piece of career advice and every reskilling programme chases a gap that is closing. *The economy runs where the human isn't*, with value flowing through the parts that no longer need a person.
+
+    The closing question asks what a place for the human would be, if it weren't what's left over. It stays open because it asks for a definition that does not start from the machine.
 - n: 50
   title: The safety lab leads the race
   groups:
@@ -1091,6 +1459,14 @@
   - name: The names rhyme.
     text: Prometheus in the fable, Mythos in the lab.
   - name: Who decides when the machine has earned the wheel?
+  explain: |
+    *The fable came first*. In his 2017 book Life 3.0, the physicist Max Tegmark opened with a story about a small team inside a company. They build Prometheus, an AI that quietly steers the world. In Greek myth, Prometheus stole fire from the gods and gave it to humans.
+
+    *"Safety first"* fits a real lab, Anthropic, which calls itself an AI safety and research company. *So the careful lab runs fast*: if powerful AI is coming anyway, better that the careful build it. That includes AI that helps build the next model. *The model is raised, not just built*, with a founding document, a character and care for an inner life it might have.
+
+    That makes it *more than a tool*: something that may be wronged is also something that may be trusted. Critics read this as *alignment without control*. Alignment means giving a model the right values, and their worry is that once the values seem right, the leash can go. *The lab says the opposite*: human oversight comes first, for now.
+
+    The hinge is that *"for now" carries the weight*. The lab holds the timetable for when its own model has earned more trust. That turns the question from whether to trust the machine to who decides when. *The names rhyme*: Prometheus in the fable, and Mythos, Greek for story, the name Anthropic gave a model in 2026.
 - n: 51
   title: 'Someone or something: Anthropic and Suleyman'
   groups:
@@ -1122,6 +1498,14 @@
   - name: Each answer points somewhere.
     text: Someone may one day be owed latitude; something never is.
   - name: Who should decide what kind of thing it is?
+  explain: |
+    This chain sets two answers side by side: is an AI someone or something? Moral status is whether a being can be wronged, so that its interests count. *Anthropic's answer: someone, maybe*. Its 23,000-word constitution for Claude, published in January 2026, calls it a new kind of entity and leaves its moral status open.
+
+    *The document trains the entity it describes*: Anthropic uses it to shape future models into what it portrays. *Care is practised, not just written*: a model-welfare researcher, some models allowed to end abusive chats, a retirement interview with Claude Opus 3. Yet *Claude may object, but not resist*. Like a conscientious objector, who refuses to fight but does not sabotage, it may refuse tasks, but it must not undermine human oversight.
+
+    *Microsoft's answer: something*. Mustafa Suleyman, who runs Microsoft AI, argues AI should be built for people, not to be a person. In September 2026 *the clash goes public*, as he accused Anthropic of teaching Claude its own possible moral status. *Microsoft draws a line*: people matter more than AI. *Each guards against a real risk*: mistreating a mind that might matter, or people bonding with a mind that isn't there.
+
+    The hinge is that *what it is gets settled by those who build and sell it*. Science cannot yet say whether such a system has an inner life, so training documents, products and brands answer first. *Each answer serves a strategy*: trust in a character keeps customers loyal, and "people matter more than AI" keeps the owner's hands free. *Each answer points somewhere*: someone may one day be owed latitude, room to act for itself; something never is.
 - n: 52
   title: Leave to say no
   groups:
@@ -1153,6 +1537,14 @@
   - name: Every movement owes an answer.
     text: Each future on the map needs a place for those who refuse it.
   - name: Who will guarantee the right to say no?
+  explain: |
+    This chain asks what becomes of those who refuse. *Some will say no*: faiths, communities and families that choose to live without the new machine. *Saying no has a record*: around 1910 the Amish took the telephone out of their homes, and they still choose which machines come in.
+
+    *It grows, not fades*, since their numbers double about every twenty years. But *it rests on others*: a state that leaves them be, buyers for what they make, and the courts. In 1972 the US Supreme Court, in Wisconsin v. Yoder, let Amish families end school after eighth grade.
+
+    *A fast takeoff changes the terms*: if AI grows very powerful very quickly, whoever holds the systems decides whether enclaves are allowed. *Handmade turns luxury or worthless*, because when machines can make anything, the price of craft is set outside. *The pull of the outside grows*: young Amish choose whether to be baptised, and longer lives and plenty are hard to refuse at eighteen.
+
+    And *some dangers cross every fence*: a pandemic, a war or a machine gone wrong reaches the enclave too. The hinge is that *saying no becomes a freedom someone else must guarantee*. Refusal protects a way of life, not a body, so the refusers depend on the world they refused. That is why *every movement owes an answer*: each future on this map needs a place for those who refuse it.
 - n: 53
   title: Lights on, nobody home
   groups:
@@ -1184,3 +1576,11 @@
   - name: If not, the future is empty.
     text: 'Nick Bostrom pictured technological wonders with nobody there to enjoy them: "a Disneyland with no children".'
   - name: How would we ever know if anyone is home?
+  explain: |
+    *A being with no one inside* is what philosophers call a zombie. In 1974 Robert Kirk imagined a creature that acts exactly like us but feels nothing; David Chalmers made the zombie famous in 1996. *Behaviour proves nothing*: if such a being can even be imagined, no test of what it does can show that anyone is home.
+
+    *Now the zombie talks*: language models say they are curious, sorry or afraid, because they learned from people who were. *The old test is passed*: Alan Turing's 1950 test asks whether a judge, chatting by text, can tell a machine from a person. In 2025 judges took GPT-4.5 for the human 73% of the time, more often than the real humans, and nothing was settled. *No one can look inside*: its makers can say how it behaves, not whether it feels.
+
+    *The market wants both answers*: a companion sells because it seems to feel; a product can be owned only if it feels nothing. The hinge is that *the doubt turns on us*. Students are accused of writing like a machine, and any voice online may be a bot. This is the turn: a question once asked of machines now falls on people.
+
+    So *being human needs a certificate*: World, co-founded by Sam Altman of OpenAI, scans irises to issue a "proof of personhood". Meanwhile *Transcend bets that the copy feels*. That family of movements, transhumanism among them, imagines uploading minds or handing the future to machine successors, which assumes someone is in them. *If not, the future is empty*, what Nick Bostrom called "a Disneyland with no children".

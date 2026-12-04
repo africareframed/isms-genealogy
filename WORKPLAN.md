@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-04: "In plain words" under all 53 themes (owner, 19:41–19:45: keep the steps, add an explanation an outsider can follow; the sample for chain 1 approved as "absolutely perfect"): two to four paragraphs each, the chain's own step names in italics, the hinge named, historical references where they help. In the Themes doc under each chain first, then `explain` in chains.yaml. Draft; the facts the writers added are checked against sources they opened.
 - 2026-12-03: Themes chain 53, "Lights on, nobody home" (owner, 22:42: p-zombies and AI), in the doc first, then the site; groups machine and inside, words black-box and augment. Draft.
 - 2026-11-27: Neuralink and Elon Musk under Transhumanism since 2019 (owner, 10:20), so Musk's panel shows three positions.
 - 2026-11-27: Moved holders (owner, 09:58), drafts with sources in the files' comments: OpenAI and Sam Altman, AI safety 2015–2024, Singularitarianism since 2025; Elon Musk, AI safety 2014–2024, and xAI and Elon Musk, Singularitarianism since 2026; Peter Thiel, Singularitarianism 2007–2015, Techno-optimism since 2009. First "Earlier" blocks on AI safety and Singularitarianism. Still open: Hinton, Sutskever.

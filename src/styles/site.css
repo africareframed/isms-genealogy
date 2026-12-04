@@ -540,6 +540,10 @@ a.hist:hover .ht { text-decoration: underline; }
 .ch-steps li.hinge strong { background: linear-gradient(transparent 58%, rgba(216, 70, 28, 0.24) 58%); }
 .ch-hinge { margin-left: 10px; font-family: var(--mono); font-size: 11px; line-height: 15px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 .ch .hm-b .wi { margin: 6px 0 0; }
+.ch-x { margin-top: 10px; padding-top: 22px; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 12px; } /* In plain words (owner, 4 Dec 2026) */
+.ch-x .kick { margin: 0 0 2px; }
+.ch-x p:not(.kick) { margin: 0; font-size: 17px; line-height: 27px; color: var(--ink); }
+.ch-x em { font-style: italic; }
 @media (max-width: 359px) { .ct { font-size: 28px; line-height: 32px; } } /* the longest names keep their arrow inside the card on the smallest phones */
 
 /* Who could gain (owner, 27 Nov 2026): the Can serve grid under the themes, 4 + 8 like a key-word page's movements.
