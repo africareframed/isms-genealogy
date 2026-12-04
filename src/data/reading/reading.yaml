@@ -105,6 +105,11 @@
       year: 2022
       publisher: Little, Brown
       note: A reporter traces how social media's algorithms amplified outrage and division around the world. The critique of the feed that humane technology builds on.
+    - authors: Madhumita Murgia
+      title: Code Dependent
+      year: 2024
+      publisher: Picador
+      note: 'The Financial Times''s AI editor follows people who live with AI around the world: data labellers in Kenya, a doctor in rural India using it to spot tuberculosis, officials in Argentina trying to predict teenage pregnancy.'
 - id: reclaim
   books:
     - authors: Brian Merchant
@@ -163,16 +168,11 @@
       year: 2026
       publisher: Liveright
       note: A Harvard historian traces how rule by machines made by corporations grew over a century to replace self-government, and argues it can be dismantled.
-    - authors: Yuval Noah Harari
-      title: Nexus
-      year: 2024
-      publisher: Random House
-      note: A history of information networks, from stories and bureaucracies to AI, asking what happens when the network makes decisions of its own.
-    - authors: Thomas Piketty
-      title: Capital in the Twenty-First Century
-      year: 2014
-      publisher: Belknap Press
-      note: 'An economist''s study of two centuries of wealth: when the return on capital outpaces growth, wealth concentrates. The background to who gains when machines do the work.'
+    - authors: Kai-Fu Lee
+      title: AI Superpowers
+      year: 2018
+      publisher: Houghton Mifflin Harcourt
+      note: 'The former head of Google China, now an investor in Beijing, sets out the race between China and the United States as seen from China, and warns of the jobs it could take.'
 - id: stories
   name: Stories
   text: Fiction and myth the debate keeps returning to.
