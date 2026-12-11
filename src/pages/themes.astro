@@ -7,7 +7,7 @@ import { parse } from 'yaml';
 import Base from '../layouts/Base.astro';
 import { FAMILIES, SITE_NAME, pageHref } from '../lib/site';
 
-// The themes (owner, 25 Nov 2026): fifty-three chains of thought about AI as it is deployed, from the master list in
+// The themes (owner, 25 Nov 2026): fifty-four chains of thought about AI as it is deployed, from the master list in
 // the owner's Claude doc. Each chain is a numbered run of steps, one of them the hinge where the argument turns, and
 // it ends on an open question. Not the key words (src/content/themes/, the old theme files): a page of its own.
 type Step = { name: string; text?: string; hinge?: boolean };
@@ -88,7 +88,7 @@ const filterCss = [
   ...WORDS.map((w) => `#tw-${w.id}:checked ~ .clist .ch:not(.w-${w.id}){display:none}`),
 ].join('');
 ---
-<Base title={`Themes · ${SITE_NAME}`} description="Fifty-three chains of thought about AI as it is deployed, each with its hinge marked, each ending on an open question.">
+<Base title={`Themes · ${SITE_NAME}`} description="Fifty-four chains of thought about AI as it is deployed, each with its hinge marked, each ending on an open question.">
   <Fragment set:html={`<style>${filterCss}</style>`} />
   <header class="wrap site-head">
     <a class="site-name" href={pageHref()}>{SITE_NAME}</a>

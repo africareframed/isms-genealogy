@@ -1,4 +1,4 @@
-# The themes: fifty-three chains of thought about AI as it is deployed (owner, 25 Nov 2026).
+# The themes: fifty-four chains of thought about AI as it is deployed (owner, 25 Nov 2026).
 # Copied word for word from the master list, the Themes tab of the owner's Claude doc
 # (https://claude.ai/artifact/KUxNk9KSaTKbzF6jHEux9z). Change the doc first, then this file.
 # groups: the first is the chain's main group; words: the ten words of the Voices tab it runs through.
@@ -1584,3 +1584,43 @@
     *The market wants both answers*: a companion sells because it seems to feel; a product can be owned only if it feels nothing. The hinge is that *the doubt turns on us*. Students are accused of writing like a machine, and any voice online may be a bot. This is the turn: a question once asked of machines now falls on people.
 
     So *being human needs a certificate*: World, co-founded by Sam Altman of OpenAI, scans irises to issue a "proof of personhood". Meanwhile *Transcend bets that the copy feels*. That family of movements, transhumanism among them, imagines uploading minds or handing the future to machine successors, which assumes someone is in them. *If not, the future is empty*, what Nick Bostrom called "a Disneyland with no children".
+- n: 54
+  title: Myth abhors a vacuum
+  groups:
+  - story
+  - state
+  words:
+  - inevitability
+  - race
+  - doom
+  steps:
+  - name: The old order gives way.
+    text: The order built after 1945 is shaken, and left and right no longer explain who stands where.
+  - name: Nothing yet fills its place.
+    text: 'Jailed by Mussolini, Antonio Gramsci called such a gap an interregnum: the old dying, the new not yet born.'
+  - name: Ordinary means seem to fail.
+    text: In 1946 Ernst Cassirer argued that political myth returns when a society's usual tools no longer seem to work.
+  - name: A second void opens.
+    text: Language models arrive, and even their makers cannot fully say how they work.
+  - name: Story fills the gap.
+    text: Most people meet AI as a coming mind, a coming doom or a coming plenty, not as statistics.
+  - name: Grand narratives return.
+    text: In 1979 Jean-François Lyotard saw the age of grand stories ending; now the singularity and the end of the world are told again.
+  - name: The tales find backers.
+    text: Some already live inside labs worth hundreds of billions of dollars, and governments take up their words.
+  - name: Myth fuses with power.
+    text: Once a story steers budgets, laws and armies, it stops describing the world and starts building it.
+    hinge: true
+  - name: The prophecy fulfils itself.
+    text: The White House called its 2025 AI plan "Winning the Race", and a race believed in is a race run.
+  - name: Plain questions sound small.
+    text: Wages, power bills and who decides seem petty beside destiny and doom.
+  - name: Can anything but a myth fill the void?
+  explain: |
+    *The old order gives way*: the alliances and rules built after 1945 are shaken, and left and right no longer explain who stands where. *Nothing yet fills its place*. Jailed by Mussolini, Antonio Gramsci called such a gap an interregnum, a time when "the old is dying and the new cannot be born".
+
+    *Ordinary means seem to fail*: in *The Myth of the State* (1946), Ernst Cassirer argued that political myth returns when usual tools stop working. AI opens *a second void*, because even its makers cannot fully say how the models reach their answers. *Story fills the gap*: most people meet AI as a coming mind, a coming doom or a coming plenty.
+
+    *Grand narratives return*, the stories that explain all of history and where it is heading. In 1979 Jean-François Lyotard described a growing disbelief in them, yet the singularity and the end of the world are told again. *The tales find backers*: some live inside labs worth hundreds of billions of dollars, and governments take up their words.
+
+    The hinge is that *myth fuses with power*: once a story steers budgets, laws and armies, it starts to build the world it describes. *The prophecy fulfils itself*: the White House called its 2025 plan "Winning the Race", and a race believed in is a race run. Then *plain questions sound small*, as wages, power bills and who decides seem petty beside destiny and doom.

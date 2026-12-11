@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-11: Hero (owner, 12:40): "just as the old order gives way and nothing yet fills its place" (the void, suggested, not stated as a cause). Themes chain 54, "Myth abhors a vacuum" (owner: the void of the remaking is why the myths spread), in the doc first, then the site; groups story and state, words inevitability, race and doom; Gramsci's interregnum, Cassirer's The Myth of the State, Lyotard, the 2025 "Winning the Race" plan. Draft.
 - 2026-12-11: Hero ending (owner, 12:34): "Each tale leads down to the roots where our future was first dreamed or dreaded."
 - 2026-12-11: Hero (owner, 12:18): the power paragraph opens "Some of these romances already live inside the labs building AI. Now all of them are meeting money, might and political power…"
 - 2026-12-11: Hero (owner, 12:10): "the dream of an artefact that answers back" in place of "a made thing".
