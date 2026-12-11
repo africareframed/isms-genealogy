@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-11: Hero, more myth (owner, 11:47): the romances paragraph gains "Under them all lies the dream of a made thing that answers back: a servant, a mirror, a centaur, a god."
 - 2026-12-11: Hero ending (owner, 11:40: not "It" after the name): "Each tale leads down to the roots where its future was first dreamed or dreaded."
 - 2026-12-11: Hero ending (owner, 11:35: "wants" is flat, and Prevent and Doubt are defined by fears too): "It unearths the roots of each tale, where its future was first dreamed or dreaded."
 - 2026-12-11: Hero ending (owner, 11:24: "It follows each tale back to its roots" too weak): "It unearths the roots of each tale, where the future it wants was first imagined."
