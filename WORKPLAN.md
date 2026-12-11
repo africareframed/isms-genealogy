@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-11: Hero order (owner, 11:20): the romances line moves up after "some as old as myth", and the power paragraph opens "Now these romances are meeting political power", so the intro climbs to the question of power before the name.
 - 2026-12-11: Hero, shorter (owner, 11:15): "Beneath the language of engineering and probability run old romances: immortality, apocalypse, national destiny, heroic refusal."
 - 2026-12-11: Hero, the name's meanings woven in (owner, 11:10: just enough for people to understand the name): "brought radical positions in from the fringe", and before the name "The debate speaks the cool language of engineering and probability, but beneath it run old romances: immortality, apocalypse, national destiny, heroic refusal." Still hinted, not spelled out.
 - 2026-12-11: Hero (owner, 11:05, asked for something stronger than "remake"): "those who expect AI to surpass us"; "replace" and "supersede" fit Singularitarianism and successionism but not Transhumanism.
