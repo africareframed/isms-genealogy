@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-11: Hero, the name's meanings woven in (owner, 11:10: just enough for people to understand the name): "brought radical positions in from the fringe", and before the name "The debate speaks the cool language of engineering and probability, but beneath it run old romances: immortality, apocalypse, national destiny, heroic refusal." Still hinted, not spelled out.
 - 2026-12-11: Hero (owner, 11:05, asked for something stronger than "remake"): "those who expect AI to surpass us"; "replace" and "supersede" fit Singularitarianism and successionism but not Transhumanism.
 - 2026-12-11: Hero (owner, 11:01: say twelve in six families, and the order): the last paragraph now names the six families and runs them from those who expect AI to surpass us to those who find it ordinary or oversold, then ends on the roots.
 - 2026-12-11: Home page on phones (owner, 10:54: unfolded is more engaging than collapsed): at 640 px and under every family is open, with no plus and no drawers; the black squares are locked there. Wider screens keep the drawers.
