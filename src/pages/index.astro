@@ -136,9 +136,11 @@ const SHOW_HISTORY_CARD = false;
       // its two cards; a click on the row opens it. Several can be open; the last opened is in the address (#prevent).
       // Without scripts every family stays open. A click opens or closes it with a short slide, the strip growing
       // into the full cards and easing to a stop (owner, 26 Nov 2026); on page load, and for reduced motion, at once.
+      // On phones every family is open and stays open: no drawers, no plus (owner, 11 Dec 2026).
       (() => {
         const fams = [...document.querySelectorAll('.fam')];
         const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const phone = matchMedia('(max-width: 640px)');
         const clear = (b) => {
           clearTimeout(b._t);
           if (b._done) b.removeEventListener('transitionend', b._done);
@@ -182,7 +184,13 @@ const SHOW_HISTORY_CARD = false;
         // on load the families fold at once: the squares go to their unlocked places without moving
         const holder = document.querySelector('.fams');
         holder.classList.add('still');
-        fams.forEach((f) => set(f, f.id === target));
+        const fit = () => fams.forEach((f) => {
+          f.querySelector('.ftog').disabled = phone.matches;
+          if (phone.matches) set(f, true);
+        });
+        fams.forEach((f) => set(f, phone.matches || f.id === target));
+        fit();
+        phone.addEventListener('change', fit);
         requestAnimationFrame(() => requestAnimationFrame(() => holder.classList.remove('still')));
         if (came) {
           came.classList.add('came');
@@ -197,6 +205,7 @@ const SHOW_HISTORY_CARD = false;
             if (opening) mark(f);
           });
           f.querySelector('.fh').addEventListener('click', () => {
+            if (phone.matches) return;
             if (String(window.getSelection ? window.getSelection() : '')) return;
             if (f.classList.contains('shut')) { set(f, true, true); mark(f); }
           });

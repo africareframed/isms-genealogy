@@ -411,7 +411,8 @@ a.hist:hover .ht { text-decoration: underline; }
   .fam, .fbody, .tgrid { grid-template-columns: minmax(0, 1fr); }
   .fam.shut .fbody { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 80px; } /* closed, both cards side by side (owner, 25 Nov 2026) */
   .fbody { row-gap: 64px; } /* stacked cards: far more space between two cards than inside one, so each text stays with its image (owner, 26 Nov 2026) */
-  .fpm { width: 20px; height: 20px; } .fpm::before, .fpm::after { top: 9px; width: 20px; }
+  .fpm { display: none; } /* on phones every family is open, no drawers (owner, 11 Dec 2026) */
+  .ftog:disabled { cursor: default; opacity: 1; color: inherit; -webkit-text-fill-color: currentColor; }
   .sec-h { font-size: 32px; line-height: 36px; }
   .vocab h1 { font-size: 44px; line-height: 48px; }
   .word { grid-template-columns: minmax(0, 1fr); }
