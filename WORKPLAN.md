@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-11: Hero ending (owner, 12:34): "Each tale leads down to the roots where our future was first dreamed or dreaded."
 - 2026-12-11: Hero (owner, 12:18): the power paragraph opens "Some of these romances already live inside the labs building AI. Now all of them are meeting money, might and political power…"
 - 2026-12-11: Hero (owner, 12:10): "the dream of an artefact that answers back" in place of "a made thing".
 - 2026-12-11: Hero (owner, 11:54): the first list as two pairs, "old romances of immortality and apocalypse, national destiny and heroic refusal", so only "a made thing that answers back" takes a colon.
