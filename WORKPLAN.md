@@ -188,7 +188,8 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
-- 2026-12-11: Hero (owner, 11:01: say twelve in six families, and the order): the last paragraph now names the six families and runs them from those who expect AI to remake humanity to those who find it ordinary or oversold, then ends on the roots.
+- 2026-12-11: Hero (owner, 11:05, asked for something stronger than "remake"): "those who expect AI to surpass us"; "replace" and "supersede" fit Singularitarianism and successionism but not Transhumanism.
+- 2026-12-11: Hero (owner, 11:01: say twelve in six families, and the order): the last paragraph now names the six families and runs them from those who expect AI to surpass us to those who find it ordinary or oversold, then ends on the roots.
 - 2026-12-11: Home page on phones (owner, 10:54: unfolded is more engaging than collapsed): at 640 px and under every family is open, with no plus and no drawers; the black squares are locked there. Wider screens keep the drawers.
 - 2026-12-04: Films on the reading page (owner, 23:34: "list them separately… include a lot, as we consider making a doc"): forty, twenty-one fiction films and series from Metropolis to The Creator, nineteen documentaries from TechnoCalyps to The AI Doc and Ghost in the Machine, each with the movements it echoes.
 - 2026-12-04: Nexus back on the reading list (owner, 23:26), after Lepore. Thirty-three books.
