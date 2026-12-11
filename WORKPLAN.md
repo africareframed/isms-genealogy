@@ -188,6 +188,7 @@ The site now has three tracks: **Movements** (the six, done), **History of AI** 
 
 ## Log
 
+- 2026-12-11: Hero (owner, 12:10): "the dream of an artefact that answers back" in place of "a made thing".
 - 2026-12-11: Hero (owner, 11:54): the first list as two pairs, "old romances of immortality and apocalypse, national destiny and heroic refusal", so only "a made thing that answers back" takes a colon.
 - 2026-12-11: Hero (owner, 11:50): "a genie, a mirror, a centaur, a god" (genie for servant: the wish, the lust and the warning), and "Now these romances are meeting money, might and political power".
 - 2026-12-11: Hero, more myth (owner, 11:47): the romances paragraph gains "Under them all lies the dream of a made thing that answers back: a servant, a mirror, a centaur, a god."
